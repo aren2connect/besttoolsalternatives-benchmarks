@@ -1,0 +1,12 @@
+10% writes  1 clients  mysql: 525 (525-525)  p99 29.683 ms  errors 0
+10% writes  1 clients  postgres: 1369 (1369-1369)  p99 13.836 ms  errors 0
+10% writes  1 clients  sqlite: 1212 (1212-1212)  p99 12.074 ms  errors 0
+10% writes  4 clients  mysql: 1254 (1254-1254)  p99 51.694 ms  errors 0
+10% writes  4 clients  postgres: 4943 (4943-4943)  p99 11.44 ms  errors 0
+10% writes  4 clients  sqlite: 969 (969-969)  p99 236.738 ms  errors 0
+100% writes  1 clients  mysql: 76 (76-76)  p99 24.521 ms  errors 0
+100% writes  1 clients  postgres: 39 (39-39)  p99 120.121 ms  errors 0
+100% writes  1 clients  sqlite: 74 (74-74)  p99 27.973 ms  errors 0
+100% writes  4 clients  mysql: 159 (159-159)  p99 37.256 ms  errors 0
+100% writes  4 clients  postgres: 244 (244-244)  p99 20.795 ms  errors 0
+100% writes  4 clients  sqlite: 16 (16-16)  p99 193.174 ms  errors 0

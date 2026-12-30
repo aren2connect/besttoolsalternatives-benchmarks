@@ -1,0 +1,5 @@
+storage: iops 122  sync p50 6.38976 ms  p99 17.69472 ms
+storage: iops 112  sync p50 6.651904 ms  p99 32.374784 ms
+storage: iops 129  sync p50 6.258688 ms  p99 21.889024 ms
+storage: iops 106  sync p50 6.651904 ms  p99 30.277632 ms
+storage: iops 88  sync p50 6.38976 ms  p99 40.108032 ms

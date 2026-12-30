@@ -1,0 +1,13 @@
+fsync=on
+full_page_writes=on
+max_connections=100
+shared_buffers=262144
+synchronous_commit=on
+wal_sync_method=fdatasync
+innodb_buffer_pool_size	2147483648
+innodb_doublewrite	ON
+innodb_flush_log_at_trx_commit	1
+innodb_flush_method	O_DIRECT
+log_bin	ON
+sync_binlog	1
+transaction_isolation	REPEATABLE-READ

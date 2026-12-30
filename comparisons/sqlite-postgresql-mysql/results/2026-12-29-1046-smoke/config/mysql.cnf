@@ -1,0 +1,6 @@
+# Tuned for 8 GB RAM; durability stays at the safe defaults.
+[mysqld]
+innodb_buffer_pool_size = 2G
+innodb_redo_log_capacity = 4G
+innodb_flush_log_at_trx_commit = 1
+sync_binlog = 1

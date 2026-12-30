@@ -1,0 +1,8 @@
+Ubuntu 26.04.1 LTS, kernel 7.0.0-56-generic
+CPU(s):                                  4
+Model name:                              AMD Ryzen 7 5700X 8-Core Processor
+Mem:           7.2Gi       672Mi       4.4Gi       6.2Mi       2.5Gi       6.6Gi
+psql (PostgreSQL) 18.7 (Ubuntu 18.7-0ubuntu0.26.04.1)
+mysql  Ver 8.4.13-0ubuntu0.26.04.1 for Linux on x86_64 ((Ubuntu))
+3.46.1 2024-08-13 09:16:08 c9c2ab54ba1f5f46360f1b4f35d849cd3f080e6fc2b6c60e91b16c63f69aalt1 (64-bit)
+go version go1.26.8 linux/amd64

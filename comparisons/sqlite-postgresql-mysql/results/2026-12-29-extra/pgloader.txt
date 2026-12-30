@@ -1,0 +1,37 @@
+2026-12-29T19:58:57.018000Z LOG pgloader version "3.6.10~devel"
+2026-12-29T19:58:57.020000Z LOG Data errors in '/tmp/pgloader/'
+2026-12-29T19:58:57.103002Z LOG Migrating from #<SQLITE-CONNECTION sqlite://~/benchdata/app.db {100538EB03}>
+2026-12-29T19:58:57.103002Z LOG Migrating into #<PGSQL-CONNECTION pgsql://bench@127.0.0.1:5432/bench {10054FA9A3}>
+2026-12-29T19:59:00.918088Z ERROR Error while formatting a row from "odd":
+2026-12-29T19:59:00.918088Z ERROR junk in string "twelve"
+2026-12-29T19:59:00.947089Z ERROR The value
+  NIL
+is not of type
+  NUMBER
+2026-12-29T19:59:00.948089Z WARNING PostgreSQL warning: there is no transaction in progress
+2026-12-29T19:59:03.459147Z LOG report summary reset
+             table name     errors       rows      bytes      total time
+-----------------------  ---------  ---------  ---------  --------------
+                  fetch          0          0                     0.000s
+        fetch meta data          0         11                     0.052s
+         Create Schemas          0          0                     0.000s
+       Create SQL Types          0          0                     0.005s
+          Create tables          0         10                     0.024s
+         Set Table OIDs          0          5                     0.005s
+-----------------------  ---------  ---------  ---------  --------------
+                  users          0      10000   456.8 kB          0.256s
+                  posts          0     100000    65.4 MB          3.586s
+               comments          0     500000    71.3 MB          5.595s
+           sqlite_stat1          0          3     0.1 kB          1.660s
+                    odd          2          0                     0.035s
+-----------------------  ---------  ---------  ---------  --------------
+COPY Threads Completion          0          4                     5.607s
+         Create Indexes          0          6                     0.514s
+ Index Build Completion          0          6                     0.483s
+        Reset Sequences          0          0                     0.027s
+           Primary Keys          0          4                     0.042s
+    Create Foreign Keys          0          0                     0.000s
+        Create Triggers          0          0                     0.000s
+       Install Comments          0          0                     0.000s
+-----------------------  ---------  ---------  ---------  --------------
+      Total import time          2     610003   137.2 MB          6.673s
