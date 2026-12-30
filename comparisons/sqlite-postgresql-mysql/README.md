@@ -2,8 +2,6 @@
 
 **Question:** when is SQLite enough, and when do you need a database server?
 
-> Draft. All measurements are done; the results are being reviewed.
-
 - [hands-on.md](hands-on.md): the exact commands of the hands-on part
 - [pitfalls.md](pitfalls.md): what to watch out for
 - [plan-extra.md](plan-extra.md): the plan for the additional tests, written beforehand

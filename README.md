@@ -2,9 +2,9 @@
 
 Scripts, settings and raw results behind the hands-on comparisons on [besttoolsalternatives.com](https://besttoolsalternatives.com).
 
-| Comparison | Status |
+| Comparison | Version |
 |---|---|
-| [SQLite vs PostgreSQL vs MySQL](comparisons/sqlite-postgresql-mysql/) | draft, all measurements done |
+| [SQLite vs PostgreSQL vs MySQL](comparisons/sqlite-postgresql-mysql/) | 1.0, 30 December 2026 |
 
 ## Who did what
 
