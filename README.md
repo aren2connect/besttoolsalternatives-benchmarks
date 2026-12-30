@@ -4,7 +4,7 @@ Scripts, settings and raw results behind the hands-on comparisons on [besttoolsa
 
 | Comparison | Version |
 |---|---|
-| [SQLite vs PostgreSQL vs MySQL](comparisons/sqlite-postgresql-mysql/) | 1.0, 30 December 2026 |
+| [SQLite vs PostgreSQL vs MySQL](comparisons/sqlite-postgresql-mysql/) | 1.1, 30 December 2026 |
 
 ## Who did what
 
