@@ -1,0 +1,19 @@
+
+345 2026-12-30 16:05:38.805200749 +0100 1-count.jsonl
+825 2026-12-30 15:23:56.198904295 +0100 2-script.jsonl
+038 2026-12-30 17:28:17.123240236 +0100 3-memory.jsonl
+888 2026-12-30 18:00:19.333210040 +0100 5-load-10-repeat.jsonl
+241 2026-12-30 17:53:55.860606848 +0100 5-load-original.jsonl
+241 2026-12-30 17:31:28.659519344 +0100 5-load.jsonl
+647 2026-12-30 16:24:28.042560645 +0100 7-crash.jsonl
+818 2026-12-30 15:18:25.733321725 +0100 m1.log
+825 2026-12-30 15:23:56.198904295 +0100 m2.log
+960 2026-12-30 16:05:38.805200749 +0100 m3.log
+647 2026-12-30 16:24:28.042560645 +0100 m4.log
+279 2026-12-30 17:31:28.659519344 +0100 m5.log
+888 2026-12-30 18:00:19.333210040 +0100 m6.log
+4 b/r/5-load-10-repeat.jsonl
+
+Later runs: start and end times are in times.log. t9 / t9old: the Matomo part was invalid and repeated (t9-matomo). Files in tryouts/ are trial runs, not results.
+4-small.jsonl: "not ready within 5 minutes" replaces a raw "timeout / failed" output that broke the line. On 1 GB Plausible never started: ClickHouse aborted with "Couldn't get 512 threads from global thread pool".
+sizes.log: 2.4 GB for Plausible right after loading was a leftover of our own date shift; 100 MB is the real size and is what tests 6 and 8 used.

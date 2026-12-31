@@ -1,0 +1,39 @@
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+plausible old version, first start: 18.34 s
+umami old version, first start: 11.88 s
+matomo old version, first start: 1.35 s
+umami password changed
+{'um': '61ff2fd6-eaad-4ebf-99f2-d04e9ae7a2fb', 'pl': 'pa--s_MDPcrqaZa24_eoET6d.js'}
+matomo step 0 welcome
+matomo step 1 systemCheck
+matomo step 2 databaseSetup
+schema Mariadb
+matomo step 3 databaseSetup
+Traceback (most recent call last):
+  File "/t/setup.py", line 28, in <module>
+    e=g.query_selector(f"select[name={q}]")
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/sync_api/_generated.py", line 8126, in query_selector
+    self._sync(self._impl_obj.query_selector(selector=selector, strict=strict))
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_page.py", line 407, in query_selector
+    return await self._main_frame.query_selector(selector, strict)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_frame.py", line 348, in query_selector
+    await self._channel.send("querySelector", None, locals_to_params(locals()))
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.query_selector: Execution context was destroyed, most likely because of a navigation
+Setting [General] enable_browser_archiving_triggering = 0... done.
+{"tool": "plausible", "rate": 20.0, "seconds": 50.0, "planned": 1000, "confirmed": 1000, "answers": {"202": 1000}, "per_second": 20.0, "p50_ms": 1.9, "p95_ms": 2.4, "p99_ms": 2.9}
+plausible stored 1000 version v3.2.1
+{"tool": "umami", "rate": 20.0, "seconds": 50.0, "planned": 1000, "confirmed": 1000, "answers": {"200": 1000}, "per_second": 20.0, "p50_ms": 13.6, "p95_ms": 31.1, "p99_ms": 90.9}
+umami stored 1000 version 3.5.0
+{"tool": "matomo", "rate": 20.0, "seconds": 50.0, "planned": 1000, "confirmed": 0, "answers": {"503": 1000}, "per_second": 0.0, "p50_ms": null, "p95_ms": null, "p99_ms": null}
+matomo stored 0 version 6.0.0
+cp: cannot create regular file 't/pl.json': Permission denied

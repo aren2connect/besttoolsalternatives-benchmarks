@@ -1,0 +1,15 @@
+{"tool":"plausible","run":1,"start_s":4.87,"idle_mb":574,"disk_mb":75}
+{"tool":"umami","run":1,"start_s":11.59,"idle_mb":127,"disk_mb":48}
+{"tool":"matomo","run":1,"start_s":3.58,"idle_mb":158,"disk_mb":403}
+{"tool":"umami","run":2,"start_s":11.6,"idle_mb":127,"disk_mb":48}
+{"tool":"matomo","run":2,"start_s":1.67,"idle_mb":158,"disk_mb":403}
+{"tool":"plausible","run":2,"start_s":4.88,"idle_mb":585,"disk_mb":75}
+{"tool":"matomo","run":3,"start_s":2.18,"idle_mb":158,"disk_mb":403}
+{"tool":"plausible","run":3,"start_s":4.68,"idle_mb":603,"disk_mb":75}
+{"tool":"umami","run":3,"start_s":11.03,"idle_mb":126,"disk_mb":48}
+{"tool":"plausible","run":4,"start_s":4.45,"idle_mb":595,"disk_mb":75}
+{"tool":"umami","run":4,"start_s":11.04,"idle_mb":127,"disk_mb":48}
+{"tool":"matomo","run":4,"start_s":2.36,"idle_mb":158,"disk_mb":403}
+{"tool":"umami","run":5,"start_s":11.05,"idle_mb":127,"disk_mb":48}
+{"tool":"matomo","run":5,"start_s":2.0,"idle_mb":158,"disk_mb":403}
+{"tool":"plausible","run":5,"start_s":4.87,"idle_mb":598,"disk_mb":75}

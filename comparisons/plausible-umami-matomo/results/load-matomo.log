@@ -1,0 +1,12 @@
+first 200 b'{"status":"success","tracked":150,"invalid":0,"invalid_indices":[]}'
+{"tool": "matomo", "answers": {"batches sent again": 10, "200": 1000000}, "seconds": 873}
+996670
+2026-12-02	35598	11866
+2026-12-03	35598	11866
+2026-12-29	35598	11866
+{"dataset":"big","views":1000000,"archive_s":232.15}
+INFO      [2026-12-30 22:55:14] 77  SCHEDULED TASKS
+INFO      [2026-12-30 22:55:14] 77  Starting Scheduled tasks... 
+INFO      [2026-12-30 22:55:15] 77  done
+INFO      [2026-12-30 22:55:15] 77  ---------------------------
+matomo views 996670 disk 1179 MB

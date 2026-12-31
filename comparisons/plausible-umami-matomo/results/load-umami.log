@@ -1,0 +1,8 @@
+first 200 b'{"size":60,"processed":60,"errors":0,"details":[],"cache":"(removed)
+{"tool": "umami", "answers": {"200": 1000000}, "seconds": 2614}
+1000000
+2026-12-02|35712|11904
+2026-12-03|35712|11904
+2026-12-29|35715|11905
+VACUUM
+umami views 1000000 disk 2166 MB

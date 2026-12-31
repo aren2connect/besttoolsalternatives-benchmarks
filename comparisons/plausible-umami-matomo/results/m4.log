@@ -1,0 +1,15 @@
+{"tool": "plausible", "run": 1, "confirmed": 731, "stored": 697, "confirmed_but_missing": 34, "missing_range": [697, 730], "last_confirmed": 730, "duplicates": 0, "recovery_s": 11.74}
+{"tool": "umami", "run": 1, "confirmed": 761, "stored": 762, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 760, "duplicates": 0, "recovery_s": 19.03}
+{"tool": "matomo", "run": 1, "confirmed": 736, "stored": 738, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 735, "duplicates": 0, "recovery_s": 2.69}
+{"tool": "umami", "run": 2, "confirmed": 771, "stored": 771, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 770, "duplicates": 0, "recovery_s": 18.3}
+{"tool": "matomo", "run": 2, "confirmed": 522, "stored": 526, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 521, "duplicates": 0, "recovery_s": 3.76}
+{"tool": "plausible", "run": 2, "confirmed": 762, "stored": 694, "confirmed_but_missing": 68, "missing_range": [694, 761], "last_confirmed": 761, "duplicates": 0, "recovery_s": 11.86}
+{"tool": "matomo", "run": 3, "confirmed": 749, "stored": 750, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 748, "duplicates": 0, "recovery_s": 2.93}
+{"tool": "plausible", "run": 3, "confirmed": 742, "stored": 694, "confirmed_but_missing": 48, "missing_range": [694, 741], "last_confirmed": 741, "duplicates": 0, "recovery_s": 12.0}
+{"tool": "umami", "run": 3, "confirmed": 756, "stored": 757, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 755, "duplicates": 0, "recovery_s": 18.7}
+{"tool": "plausible", "run": 4, "confirmed": 761, "stored": 698, "confirmed_but_missing": 63, "missing_range": [698, 760], "last_confirmed": 760, "duplicates": 0, "recovery_s": 12.09}
+{"tool": "umami", "run": 4, "confirmed": 771, "stored": 777, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 770, "duplicates": 0, "recovery_s": 18.96}
+{"tool": "matomo", "run": 4, "confirmed": 764, "stored": 764, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 763, "duplicates": 0, "recovery_s": 3.31}
+{"tool": "umami", "run": 5, "confirmed": 735, "stored": 736, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 734, "duplicates": 0, "recovery_s": 18.69}
+{"tool": "matomo", "run": 5, "confirmed": 739, "stored": 740, "confirmed_but_missing": 0, "missing_range": null, "last_confirmed": 738, "duplicates": 0, "recovery_s": 2.64}
+{"tool": "plausible", "run": 5, "confirmed": 776, "stored": 697, "confirmed_but_missing": 79, "missing_range": [697, 775], "last_confirmed": 775, "duplicates": 0, "recovery_s": 11.86}

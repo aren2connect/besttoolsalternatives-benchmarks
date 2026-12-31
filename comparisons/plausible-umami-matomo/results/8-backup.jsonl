@@ -1,0 +1,15 @@
+{"tool":"plausible","run":1,"dataset":"big","views":1000000,"disk_mb":100,"copy_s":2.27,"offline_s":17.26,"backup_mb":29,"restore_s":11.94,"identical":true}
+{"tool":"umami","run":1,"dataset":"big","views":1000000,"disk_mb":2165,"copy_s":34.0,"offline_s":59.47,"backup_mb":515,"restore_s":42.18,"identical":true}
+{"tool":"matomo","run":1,"dataset":"big","views":996670,"disk_mb":1115,"copy_s":33.2,"offline_s":39.19,"backup_mb":301,"restore_s":18.68,"identical":true}
+{"tool":"umami","run":2,"dataset":"big","views":1000000,"disk_mb":2165,"copy_s":36.93,"offline_s":67.43,"backup_mb":515,"restore_s":41.67,"identical":true}
+{"tool":"matomo","run":2,"dataset":"big","views":996670,"disk_mb":1115,"copy_s":34.52,"offline_s":48.79,"backup_mb":301,"restore_s":18.32,"identical":true}
+{"tool":"plausible","run":2,"dataset":"big","views":1000000,"disk_mb":101,"copy_s":2.41,"offline_s":17.33,"backup_mb":29,"restore_s":12.98,"identical":true}
+{"tool":"matomo","run":3,"dataset":"big","views":996670,"disk_mb":1115,"copy_s":32.31,"offline_s":46.94,"backup_mb":301,"restore_s":14.33,"identical":true}
+{"tool":"plausible","run":3,"dataset":"big","views":1000000,"disk_mb":102,"copy_s":2.39,"offline_s":17.94,"backup_mb":30,"restore_s":13.72,"identical":true}
+{"tool":"umami","run":3,"dataset":"big","views":1000000,"disk_mb":2165,"copy_s":35.77,"offline_s":65.97,"backup_mb":515,"restore_s":40.52,"identical":true}
+{"tool":"plausible","run":4,"dataset":"big","views":1000000,"disk_mb":105,"copy_s":2.52,"offline_s":18.35,"backup_mb":31,"restore_s":12.54,"identical":true}
+{"tool":"umami","run":4,"dataset":"big","views":1000000,"disk_mb":2165,"copy_s":35.19,"offline_s":63.14,"backup_mb":515,"restore_s":38.03,"identical":true}
+{"tool":"matomo","run":4,"dataset":"big","views":996670,"disk_mb":1115,"copy_s":33.09,"offline_s":39.56,"backup_mb":301,"restore_s":16.53,"identical":true}
+{"tool":"umami","run":5,"dataset":"big","views":1000000,"disk_mb":2165,"copy_s":35.38,"offline_s":65.97,"backup_mb":515,"restore_s":41.13,"identical":true}
+{"tool":"matomo","run":5,"dataset":"big","views":996670,"disk_mb":1115,"copy_s":32.89,"offline_s":49.79,"backup_mb":301,"restore_s":18.43,"identical":true}
+{"tool":"plausible","run":5,"dataset":"big","views":1000000,"disk_mb":102,"copy_s":2.7,"offline_s":17.12,"backup_mb":30,"restore_s":11.7,"identical":true}

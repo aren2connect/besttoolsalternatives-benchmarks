@@ -1,0 +1,3 @@
+ghcr.io/plausible/community-edition:v3.2.1
+ghcr.io/umami-software/umami:3.5.0
+docker.io/library/matomo:6.0.0-apache

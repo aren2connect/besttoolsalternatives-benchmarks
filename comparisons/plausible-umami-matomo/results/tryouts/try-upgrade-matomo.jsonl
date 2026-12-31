@@ -1,0 +1,2 @@
+{"tool":"matomo","run":1,"from":"6.0.0","after_new_image":"6.0.0","to":"6.0.0","restart_s":"1.11","identical":true,"before":0,"after_100_more":0,"error_lines":0,"in_app":null}
+{"tool":"matomo","run":2,"from":"6.0.0","after_new_image":"6.0.0","to":"6.0.0","restart_s":"1.1","identical":true,"before":0,"after_100_more":0,"error_lines":0,"in_app":null}

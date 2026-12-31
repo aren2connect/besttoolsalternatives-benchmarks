@@ -1,0 +1,65 @@
+INFO      [2026-12-30 21:34:15] 75  ---------------------------
+INFO      [2026-12-30 21:34:15] 75  INIT
+INFO      [2026-12-30 21:34:15] 75  Running Matomo 6.0.1 as Super User
+INFO      [2026-12-30 21:34:15] 75  ---------------------------
+INFO      [2026-12-30 21:34:15] 75  NOTES
+INFO      [2026-12-30 21:34:15] 75  - Async process archiving supported, using CliMulti.
+INFO      [2026-12-30 21:34:15] 75  - Reports for today will be processed at most every 900 seconds. You can change this value in Matomo UI > Settings > General Settings.
+INFO      [2026-12-30 21:34:15] 75  - Will process 1 websites (--force-idsites)
+INFO      [2026-12-30 21:34:15] 75  - Will process specified sites: 1
+INFO      [2026-12-30 21:34:15] 75  ---------------------------
+INFO      [2026-12-30 21:34:15] 75  START
+INFO      [2026-12-30 21:34:15] 75  Starting Matomo reports archiving...
+INFO      [2026-12-30 21:34:15] 75  1 out of 3 archivers running currently
+INFO      [2026-12-30 21:34:15] 75  Start processing archives for site 1.
+INFO      [2026-12-30 21:34:16] 75    Will invalidate archived reports for today in site ID = 1's timezone (2026-12-30 00:00:00).
+INFO      [2026-12-30 21:34:16] 75    Will invalidate archived reports for yesterday in site ID = 1's timezone (2026-12-29 00:00:00).
+INFO      [2026-12-30 21:34:16] 75  Found no visits for site ID = 1, day (2026-12-30,2026-12-30), site is using the tracker so skipping archiving...
+INFO      [2026-12-30 21:34:17] 75  Archived website id 1, period = day, date = 2026-12-29, segment = '', 36 visits found. Time elapsed: 1.029s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:17] 75  Archived website id 1, period = day, date = 2026-12-28, segment = '', 36 visits found. Time elapsed: 1.029s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:17] 75  Archived website id 1, period = week, date = 2026-12-28, segment = '', 72 visits found. Time elapsed: 0.515s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:17] 75  Archived website id 1, period = day, date = 2026-12-27, segment = '', 36 visits found. Time elapsed: 0.515s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:17] 75  Archived website id 1, period = day, date = 2026-12-26, segment = '', 36 visits found. Time elapsed: 0.515s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:18] 75  Archived website id 1, period = day, date = 2026-12-25, segment = '', 36 visits found. Time elapsed: 0.516s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:18] 75  Archived website id 1, period = day, date = 2026-12-24, segment = '', 36 visits found. Time elapsed: 0.516s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:18] 75  Archived website id 1, period = day, date = 2026-12-23, segment = '', 36 visits found. Time elapsed: 0.516s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:19] 75  Archived website id 1, period = day, date = 2026-12-22, segment = '', 36 visits found. Time elapsed: 0.516s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:19] 75  Archived website id 1, period = day, date = 2026-12-21, segment = '', 36 visits found. Time elapsed: 0.516s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:19] 75  Archived website id 1, period = day, date = 2026-12-20, segment = '', 36 visits found. Time elapsed: 0.516s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:19] 75  Archived website id 1, period = week, date = 2026-12-21, segment = '', 252 visits found. Time elapsed: 0.518s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:19] 75  Archived website id 1, period = day, date = 2026-12-19, segment = '', 36 visits found. Time elapsed: 0.518s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:19] 75  Archived website id 1, period = day, date = 2026-12-18, segment = '', 36 visits found. Time elapsed: 0.518s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:20] 75  Archived website id 1, period = day, date = 2026-12-17, segment = '', 36 visits found. Time elapsed: 0.520s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:20] 75  Archived website id 1, period = day, date = 2026-12-16, segment = '', 36 visits found. Time elapsed: 0.520s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:20] 75  Archived website id 1, period = day, date = 2026-12-15, segment = '', 36 visits found. Time elapsed: 0.520s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:21] 75  Archived website id 1, period = day, date = 2026-12-14, segment = '', 36 visits found. Time elapsed: 0.778s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:21] 75  Archived website id 1, period = day, date = 2026-12-13, segment = '', 36 visits found. Time elapsed: 0.778s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:21] 75  Archived website id 1, period = day, date = 2026-12-12, segment = '', 36 visits found. Time elapsed: 0.778s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:21] 75  Archived website id 1, period = week, date = 2026-12-14, segment = '', 252 visits found. Time elapsed: 0.517s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:21] 75  Archived website id 1, period = day, date = 2026-12-11, segment = '', 36 visits found. Time elapsed: 0.517s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:21] 75  Archived website id 1, period = day, date = 2026-12-10, segment = '', 36 visits found. Time elapsed: 0.517s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:26] 75  Archived website id 1, period = day, date = 2026-12-09, segment = '', 35 visits found. Time elapsed: 4.712s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:26] 75  Archived website id 1, period = day, date = 2026-12-08, segment = '', 35 visits found. Time elapsed: 4.712s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:26] 75  Archived website id 1, period = day, date = 2026-12-07, segment = '', 35 visits found. Time elapsed: 4.712s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:27] 75  Archived website id 1, period = week, date = 2026-12-07, segment = '', 249 visits found. Time elapsed: 1.042s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:27] 75  Archived website id 1, period = day, date = 2026-12-06, segment = '', 35 visits found. Time elapsed: 1.297s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:28] 75  Archived website id 1, period = day, date = 2026-12-05, segment = '', 35 visits found. Time elapsed: 1.046s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:28] 75  Archived website id 1, period = day, date = 2026-12-04, segment = '', 35 visits found. Time elapsed: 0.519s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:28] 75  Archived website id 1, period = day, date = 2026-12-03, segment = '', 35 visits found. Time elapsed: 0.519s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:28] 75  Archived website id 1, period = day, date = 2026-12-02, segment = '', 35 visits found. Time elapsed: 0.519s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:29] 75  Archived website id 1, period = month, date = 2026-12-01, segment = '', 1000 visits found. Time elapsed: 0.455s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:29] 75  Archived website id 1, period = week, date = 2026-11-30, segment = '', 175 visits found. Time elapsed: 0.489s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:30] 75  Archived website id 1, period = year, date = 2026-01-01, segment = '', 1000 visits found. Time elapsed: 0.479s, Peak memory: 34.5 M
+INFO      [2026-12-30 21:34:30] 75  Finished archiving for site 1, 36 API requests, Time elapsed: 14.198s [1 / 1 done]
+INFO      [2026-12-30 21:34:30] 75  Done archiving!
+INFO      [2026-12-30 21:34:30] 75  ---------------------------
+INFO      [2026-12-30 21:34:30] 75  SUMMARY
+INFO      [2026-12-30 21:34:30] 75  Processed 35 archives.
+INFO      [2026-12-30 21:34:30] 75  Total API requests: 35
+INFO      [2026-12-30 21:34:30] 75  done: 35 req, 14205 ms, no error
+INFO      [2026-12-30 21:34:30] 75  Time elapsed: 14.205s
+INFO      [2026-12-30 21:34:30] 75  ---------------------------
+INFO      [2026-12-30 21:34:30] 75  SCHEDULED TASKS
+INFO      [2026-12-30 21:34:30] 75  Starting Scheduled tasks... 
+INFO      [2026-12-30 21:34:30] 75  done
+INFO      [2026-12-30 21:34:30] 75  ---------------------------

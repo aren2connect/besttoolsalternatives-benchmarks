@@ -1,0 +1,10 @@
+first 500 b'{"status":"error","tracked":0,"invalid":0}'
+first 200 b'{"status":"success","tracked":0,"invalid":150}'
+{"tool": "matomo", "answers": {"500": 750, "200": 2250}, "seconds": 0}
+0
+{"dataset":"try","views":3000,"archive_s":1.5}
+INFO      [2026-12-30 19:59:17] 69  SCHEDULED TASKS
+INFO      [2026-12-30 19:59:17] 69  Starting Scheduled tasks... 
+INFO      [2026-12-30 19:59:17] 69  done
+INFO      [2026-12-30 19:59:17] 69  ---------------------------
+matomo views 0 disk 393 MB

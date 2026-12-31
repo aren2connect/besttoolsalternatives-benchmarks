@@ -1,0 +1,34 @@
+INFO      [2026-12-30 19:45:55] 63  ---------------------------
+INFO      [2026-12-30 19:45:55] 63  INIT
+INFO      [2026-12-30 19:45:55] 63  Running Matomo 6.0.1 as Super User
+INFO      [2026-12-30 19:45:55] 63  ---------------------------
+INFO      [2026-12-30 19:45:55] 63  NOTES
+INFO      [2026-12-30 19:45:55] 63  - Async process archiving supported, using CliMulti.
+INFO      [2026-12-30 19:45:55] 63  - Reports for today will be processed at most every 900 seconds. You can change this value in Matomo UI > Settings > General Settings.
+INFO      [2026-12-30 19:45:55] 63  - Will process 1 websites (--force-idsites)
+INFO      [2026-12-30 19:45:55] 63  - Will process specified sites: 1
+INFO      [2026-12-30 19:45:55] 63  ---------------------------
+INFO      [2026-12-30 19:45:55] 63  START
+INFO      [2026-12-30 19:45:55] 63  Starting Matomo reports archiving...
+INFO      [2026-12-30 19:45:55] 63  1 out of 3 archivers running currently
+INFO      [2026-12-30 19:45:55] 63  Start processing archives for site 1.
+INFO      [2026-12-30 19:45:55] 63    Will invalidate archived reports for today in site ID = 1's timezone (2026-12-30 00:00:00).
+INFO      [2026-12-30 19:45:55] 63    Will invalidate archived reports for yesterday in site ID = 1's timezone (2026-12-29 00:00:00).
+INFO      [2026-12-30 19:45:55] 63  Found no visits for site ID = 1, day (2026-12-29,2026-12-29), site is using the tracker so skipping archiving...
+INFO      [2026-12-30 19:45:55] 63  Archived website id 1, period = day, date = 2026-12-30, segment = '', 200 visits found. Time elapsed: 0.408s, Peak memory: 34.5 M
+INFO      [2026-12-30 19:45:55] 63  Archived website id 1, period = week, date = 2026-12-28, segment = '', 200 visits found. Time elapsed: 0.360s, Peak memory: 34.5 M
+INFO      [2026-12-30 19:45:56] 63  Archived website id 1, period = month, date = 2026-12-01, segment = '', 200 visits found. Time elapsed: 0.344s, Peak memory: 34.5 M
+INFO      [2026-12-30 19:45:56] 63  Archived website id 1, period = year, date = 2026-01-01, segment = '', 200 visits found. Time elapsed: 0.484s, Peak memory: 34.5 M
+INFO      [2026-12-30 19:45:56] 63  Finished archiving for site 1, 5 API requests, Time elapsed: 1.776s [1 / 1 done]
+INFO      [2026-12-30 19:45:56] 63  Done archiving!
+INFO      [2026-12-30 19:45:56] 63  ---------------------------
+INFO      [2026-12-30 19:45:56] 63  SUMMARY
+INFO      [2026-12-30 19:45:56] 63  Processed 4 archives.
+INFO      [2026-12-30 19:45:56] 63  Total API requests: 4
+INFO      [2026-12-30 19:45:56] 63  done: 4 req, 1784 ms, no error
+INFO      [2026-12-30 19:45:56] 63  Time elapsed: 1.784s
+INFO      [2026-12-30 19:45:56] 63  ---------------------------
+INFO      [2026-12-30 19:45:56] 63  SCHEDULED TASKS
+INFO      [2026-12-30 19:45:56] 63  Starting Scheduled tasks... 
+INFO      [2026-12-30 19:45:57] 63  done
+INFO      [2026-12-30 19:45:57] 63  ---------------------------

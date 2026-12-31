@@ -1,0 +1,3 @@
+{"tool":"plausible","run":1,"dataset":"base","views":300,"disk_mb":76,"copy_s":0.9,"offline_s":14.95,"backup_mb":10,"restore_s":15.11,"identical":true}
+{"tool":"umami","run":1,"dataset":"base","views":300,"disk_mb":49,"copy_s":0.66,"offline_s":19.26,"backup_mb":7,"restore_s":17.7,"identical":true}
+{"tool":"matomo","run":1,"dataset":"base","views":300,"disk_mb":403,"copy_s":7.67,"offline_s":14.8,"backup_mb":84,"restore_s":6.15,"identical":true}

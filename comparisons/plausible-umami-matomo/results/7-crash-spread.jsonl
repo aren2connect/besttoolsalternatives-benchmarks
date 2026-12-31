@@ -1,0 +1,5 @@
+{"tool": "plausible", "run": 1, "confirmed": 738, "stored": 694, "confirmed_but_missing": 44, "missing_range": [694, 737], "last_confirmed": 737, "duplicates": 0, "recovery_s": 11.4}
+{"tool": "plausible", "run": 2, "confirmed": 782, "stored": 693, "confirmed_but_missing": 89, "missing_range": [693, 781], "last_confirmed": 781, "duplicates": 0, "recovery_s": 11.4}
+{"tool": "plausible", "run": 3, "confirmed": 833, "stored": 693, "confirmed_but_missing": 140, "missing_range": [693, 832], "last_confirmed": 832, "duplicates": 0, "recovery_s": 11.65}
+{"tool": "plausible", "run": 4, "confirmed": 881, "stored": 699, "confirmed_but_missing": 182, "missing_range": [699, 880], "last_confirmed": 880, "duplicates": 0, "recovery_s": 11.38}
+{"tool": "plausible", "run": 5, "confirmed": 931, "stored": 702, "confirmed_but_missing": 229, "missing_range": [702, 930], "last_confirmed": 930, "duplicates": 0, "recovery_s": 12.06}
