@@ -1,0 +1,66 @@
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:48:40+01:00", "test": "limit 2 x 1 MB", "lines_kept": [10000, 10000, 11578, 13223, 14882, 15164, 16540, 9856, 11514, 13173, 13173, 14831, 16490, 16490], "newest_line": [10000, 10000, 20000, 30000, 40000, 40282, 50000, 60000, 70000, 80000, 80000, 90000, 100000, 100000]}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:48:40+01:00", "test": "no limit", "driver": "json-file", "lines_kept": 200000, "lines_written": 200000}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:04+01:00", "test": "known number, 1000", "found": 1000}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:07+01:00", "test": "after restart, 2000", "found": 2000}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:07+01:00", "test": "container --tail 5", "lines": 5}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:10+01:00", "test": "container --since 2s", "found": 2, "lines": 2}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:15+01:00", "test": "container, live", "found": 2}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:15+01:00", "test": "project --tail 5", "rc": 0, "lines": 20, "example": "count-1  | line-996"}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:20+01:00", "test": "project, live", "found": 2}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:21+01:00", "test": "project --since 3s", "rc": 0, "found": 2, "lines": 4, "last": "web-1  | SERVER - - [31/Dec/2026:18:49:20 +0000] \"GET /project-since HTTP/1.1\" 404 153 \"-\" \"curl/8.18.0\" \"-\""}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:23+01:00", "test": "project stats --no-stream", "rc": 0, "lines": 6, "last": "d3ba7ddb54cf   t11-docker-root-2-load-1     49.80%    50.48MiB / 128MiB     39.44%    1.74kB / 126B     0B / 0B       1"}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:43:28+01:00", "test": "limit 2 x 1 MB", "lines_kept": [10000, 10000, 11579, 13224, 14882, 14882, 16540, 9857, 11515, 13173, 13173, 14832, 16491, 16491], "newest_line": [10000, 10000, 20000, 30000, 40000, 40000, 50000, 60000, 70000, 80000, 80000, 90000, 100000, 100000]}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:43:29+01:00", "test": "no limit", "driver": "json-file", "lines_kept": 200000, "lines_written": 200000}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:43:50+01:00", "test": "known number, 1000", "found": 1000}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:43:53+01:00", "test": "after restart, 2000", "found": 2000}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:43:53+01:00", "test": "container --tail 5", "lines": 5}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:43:56+01:00", "test": "container --since 2s", "found": 2, "lines": 2}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:01+01:00", "test": "container, live", "found": 2}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:01+01:00", "test": "project --tail 5", "rc": 0, "lines": 20, "example": "count-1   | line-996"}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:06+01:00", "test": "project, live", "found": 2}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:07+01:00", "test": "project --since 3s", "rc": 0, "found": 2, "lines": 4, "last": "web-1  | 172.19.0.1 - - [31/Dec/2026:18:44:06 +0000] \"GET /project-since HTTP/1.1\" 404 153 \"-\" \"curl/8.18.0\" \"-\""}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:09+01:00", "test": "project stats --no-stream", "rc": 0, "lines": 6, "last": "890633c5e9ad   t11-docker-rootless-2-biglog-1   0.00%     368KiB / 7.244GiB     0.00%     2.24kB / 126B     0B / 0B     1"}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:24:49+01:00", "test": "limit 2 x 1 MB", "lines_kept": [1581, 1581, 3227, 4886, 6545, 6545, 8204, 1523, 3182, 4842, 4842, 6501, 8160, 8160], "newest_line": [10000, 10000, 20000, 30000, 40000, 40000, 50000, 60000, 70000, 80000, 80000, 90000, 100000, 100000]}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:24:50+01:00", "test": "no limit", "driver": "time=\"2026-12-31T19:24:49+01:00\" level=fatal msg=\"template parsing error: template: :1:13: executing \\\"\\\" at <.HostConfig.LogConfig.Type>: map has no entry for key \\\"Type\\\"\"", "lines_kept": 200000, "lines_written": 200000}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:07+01:00", "test": "known number, 1000", "found": 1000}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:16+01:00", "test": "after restart, 2000", "found": 2000}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:16+01:00", "test": "container --tail 5", "lines": 5}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:20+01:00", "test": "container --since 2s", "found": 2, "lines": 2}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:25+01:00", "test": "container, live", "found": 2}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:25+01:00", "test": "project --tail 5", "rc": 0, "lines": 20, "example": "count-1  |line-996"}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:30+01:00", "test": "project, live", "found": 4}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:31+01:00", "test": "project --since 3s", "rc": 1, "found": 0, "lines": 1, "last": "time=\"2026-12-31T19:25:31+01:00\" level=fatal msg=\"unknown flag: --since\""}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:31+01:00", "test": "project stats --no-stream", "rc": 1, "lines": 1, "last": "time=\"2026-12-31T19:25:31+01:00\" level=fatal msg=\"unknown flag: --no-stream\""}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:18:26+01:00", "test": "limit 2 x 1 MB", "lines_kept": [1580, 1580, 3226, 4885, 6544, 8204, 8204, 1523, 3182, 4841, 4841, 6501, 8160, 8160], "newest_line": [10000, 10000, 20000, 30000, 40000, 50000, 50000, 60000, 70000, 80000, 80000, 90000, 100000, 100000]}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:18:26+01:00", "test": "no limit", "driver": "time=\"2026-12-31T19:18:26+01:00\" level=fatal msg=\"template parsing error: template: :1:13: executing \\\"\\\" at <.HostConfig.LogConfig.Type>: map has no entry for key \\\"Type\\\"\"", "lines_kept": 200000, "lines_written": 200000}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:18:48+01:00", "test": "known number, 1000", "found": 1000}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:18:51+01:00", "test": "after restart, 2000", "found": 2000}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:18:51+01:00", "test": "container --tail 5", "lines": 5}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:18:55+01:00", "test": "container --since 2s", "found": 2, "lines": 2}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:00+01:00", "test": "container, live", "found": 2}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:00+01:00", "test": "project --tail 5", "rc": 0, "lines": 16, "example": "count-1  |line-996"}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:05+01:00", "test": "project, live", "found": 4}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:06+01:00", "test": "project --since 3s", "rc": 1, "found": 0, "lines": 1, "last": "time=\"2026-12-31T19:19:06+01:00\" level=fatal msg=\"unknown flag: --since\""}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:06+01:00", "test": "project stats --no-stream", "rc": 1, "lines": 1, "last": "time=\"2026-12-31T19:19:06+01:00\" level=fatal msg=\"unknown flag: --no-stream\""}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:16+01:00", "test": "limit 2 x 1 MB", "lines_kept": [10000, 10000, 9359, 8834, 8308, 8308, 7782, 7256, 6730, 6204, 6204, 5678, 5154, 5154], "newest_line": [10000, 10000, 20000, 30000, 40000, 40000, 50000, 60000, 70000, 80000, 80000, 90000, 100000, 100000]}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:16+01:00", "test": "no limit", "driver": "journald", "lines_kept": 37500, "lines_written": 200000}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:43+01:00", "test": "known number, 1000", "found": 1000}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:46+01:00", "test": "after restart, 2000", "found": 2000}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:46+01:00", "test": "container --tail 5", "lines": 5}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:49+01:00", "test": "container --since 2s", "found": 2, "lines": 2}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:54+01:00", "test": "container, live", "found": 2}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:37:55+01:00", "test": "project --tail 5", "rc": 0, "lines": 20, "example": "278ac5e86add line-996"}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:00+01:00", "test": "project, live", "found": 2}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:00+01:00", "test": "project --since 3s", "rc": 0, "found": 2, "lines": 2, "last": "e2e00a0c181c SERVER - - [31/Dec/2026:18:38:00 +0000] \"GET /project-since HTTP/1.1\" 404 153 \"-\" \"curl/8.18.0\" \"-\""}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:00+01:00", "test": "project stats --no-stream", "rc": 0, "lines": 6, "last": "b2c4752f46bf  t11-podman-root-2_load_1    50.12%      52.81MB / 134.2MB  39.35%      4.028kB / 698B    0B / 0B       1           11.00163s   50.12%"}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:18+01:00", "test": "limit 2 x 1 MB", "lines_kept": [10000, 10000, 9359, 8837, 8311, 10526, 7785, 7260, 6734, 6208, 6208, 5682, 5156, 5156], "newest_line": [10000, 10000, 20000, 30000, 40000, 42215, 50000, 60000, 70000, 80000, 80000, 90000, 100000, 100000]}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:18+01:00", "test": "no limit", "driver": "journald", "lines_kept": 37419, "lines_written": 200000}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:46+01:00", "test": "known number, 1000", "found": 1000}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:49+01:00", "test": "after restart, 2000", "found": 2000}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:49+01:00", "test": "container --tail 5", "lines": 5}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:52+01:00", "test": "container --since 2s", "found": 2, "lines": 2}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:58+01:00", "test": "container, live", "found": 2}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:31:58+01:00", "test": "project --tail 5", "rc": 0, "lines": 20, "example": "420b7031ec92 line-996"}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:03+01:00", "test": "project, live", "found": 2}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:03+01:00", "test": "project --since 3s", "rc": 0, "found": 2, "lines": 2, "last": "7ba20d337c1c 10.89.1.6 - - [31/Dec/2026:18:32:03 +0000] \"GET /project-since HTTP/1.1\" 404 153 \"-\" \"curl/8.18.0\" \"-\""}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:04+01:00", "test": "project stats --no-stream", "rc": 0, "lines": 6, "last": "fa428fee115f  t11-podman-rootless-2_load_1    50.09%      52.8MB / 134.2MB   39.34%      3.978kB / 698B  0B / 0B     1           12.300286s  50.09%"}

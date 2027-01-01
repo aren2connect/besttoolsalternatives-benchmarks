@@ -1,0 +1,65 @@
+docker log run 1: kept=16497 first=line-83504 012 last=line-100000 01
+docker log run 2: kept=16489 first=line-83512 012 last=line-100000 01
+docker log run 3: kept=16492 first=line-83509 012 last=line-100000 01
+docker idle container, stats --no-stream: 2850bd018b39   cpu-135630   0.00%     372KiB / 7.244GiB   0.00%     782B / 126B   0B / 0B     1
+docker idle container, stats live 4s:     2850bd018b39   cpu-135630   0.00%     372KiB / 7.244GiB   0.00%     782B / 126B   0B / 0B     1 [K
+podman log run 1: kept=5243 first=line-94758 012 last=line-100000 01
+podman log run 2: kept=5232 first=line-94769 012 last=line-100000 01
+podman log run 3: kept=5166 first=line-94835 012 last=line-100000 01
+podman idle container, stats --no-stream: 31e086f4b35a  cpu-135630  35.11%      258kB / 7.778GB    0.00%       198B / 612B  0B / 0B     1           5.004602s   35.11%
+podman idle container, stats live 4s:     31e086f4b35a  cpu-135630  35.02%      258kB / 7.778GB    0.00%       198B / 612B  0B / 0B     1           5.004602s   35.02%
+nerdctl log run 1: kept=8222 first=line-91779 012 last=line-100000 01
+nerdctl log run 2: kept=8173 first=line-91828 012 last=line-100000 01
+nerdctl log run 3: kept=8178 first=line-91823 012 last=line-100000 01
+nerdctl idle container, stats --no-stream: e2c84cf9a671   cpu-135630   0.00%     368KiB / 7.244GiB   0.00%     1.44kB / 612B   0B / 0B     1
+nerdctl idle container, stats live 4s:     e2c84cf9a671   cpu-135630   0.00%     368KiB / 7.244GiB   0.00%     1.44kB / 612B   0B / 0B     1
+-- nerdctl log files on disk
+986514 0194d39f9348c1dfff15d508d7dbd4bcd2360a313b397fcba86f117c9259f22b-json.log
+999900 0194d39f9348c1dfff15d508d7dbd4bcd2360a313b397fcba86f117c9259f22b-json.log.11
+11960 1b8212b5e56e299c95490eeb84e3287df0b9fd03b6f76712e709ca76159399e9-json.log
+236365 71a74ce3a0630f4a642b759be7b398d7fac54ecfd09c80655dbe5bdde3b2c241-json.log
+11247 d6152d3c13df04526d5fbd0b3b120d7f32643d6156ec2e6a3f2abfbfa135e3ea-json.log
+980446 d9f2f438b8082b072a97d698aa54f18624bddc6e00cda7e12bdf594d4370ccf1-json.log
+1000000 d9f2f438b8082b072a97d698aa54f18624bddc6e00cda7e12bdf594d4370ccf1-json.log.11
+999957 e9ec8a3b9071dc7e25dcdbb6bca32359d890499d4045f48425dbe5d83b1d935c-json.log.12
+979835 f884c8b86d7df7a84202bbb6436ea0aded97e72a98b20ceed32317a63ca6019a-json.log
+999967 f884c8b86d7df7a84202bbb6436ea0aded97e72a98b20ceed32317a63ca6019a-json.log.11
+-- docker log files on disk
+10906 11d292aa2444a0
+976879 22927c04f7676
+1000110 22927c04f767
+11385 3f14605ad0ced4
+976892 58bcf7d57b663
+1000056 58bcf7d57b66
+976564 63fba5ea88f84
+1000069 63fba5ea88f8
+977827 f2b24798c9727
+1000105 f2b24798c972
+236329 f705b9f171450
+-- blocked by AppArmor
+      1 
+      4 operation="open" profile="who" name="/etc/nsswitch.conf" comm="who" requested_mask="r" 
+      4 operation="open" profile="who" name="/etc/passwd" comm="who" requested_mask="r" 
+      1 operation="signal" profile="pasta" comm="podman" requested_mask="receive" signal=term peer="podman"
+      2 operation="signal" profile="pasta" comm="podman" requested_mask="receive" signal=term peer="podman" 
+== idle, live, interval 2s
+live-1 now=52.64% avg=52.63596935416649
+live-2 now=54.10% avg=54.10260944437204
+live-3 now=55.52% avg=55.51946426971739
+live-1 now=0.00% avg=43.51297687000056
+live-2 now=0.00% avg=44.50652874646929
+live-3 now=0.00% avg=45.463428790580586
+live-1 now=0.00% avg=37.08451615677841
+live-2 now=0.00% avg=37.8002011233823
+live-3 now=0.00% avg=38.49077880196758
+live-1 now=0.00% avg=32.31267686917498
+live-2 now=0.00% avg=32.85239192547317
+live-3 now=0.00% avg=33.37407287476265
+live-1 now=0.00% avg=28.62745121765603
+live-2 now=0.00% avg=29.046837155635895
+live-3 now=0.00% avg=29.4553647334654
+== no-stream
+live-1 now=27.09%
+live-2 now=27.47%
+live-3 now=27.83%
+3

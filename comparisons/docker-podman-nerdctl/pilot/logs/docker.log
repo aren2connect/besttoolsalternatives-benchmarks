@@ -1,0 +1,259 @@
+
+### versions
+$ docker version | head -30; docker compose version
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.2.2
+  GitCommit:        
+ runc:
+  Version:          1.4.0-0ubuntu1
+  GitCommit:        
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        
+Docker Compose version 2.40.3+ds1-0ubuntu1
+rc=0
+
+### compose up
+$ docker compose up -d
+ Network docker_back  Created
+ Volume docker_dbdata  Creating
+ Volume docker_dbdata  Created
+ Container docker-db-1  Creating
+ Container docker-biglog-1  Creating
+ Container docker-count-1  Creating
+ Container docker-load-1  Creating
+ Container docker-load-1  Created
+ Container docker-biglog-1  Created
+ Container docker-count-1  Created
+ Container docker-db-1  Created
+ Container docker-web-1  Creating
+ Container docker-web-1  Created
+ Container docker-load-1  Starting
+ Container docker-db-1  Starting
+ Container docker-count-1  Starting
+ Container docker-biglog-1  Starting
+ Container docker-load-1  Started
+ Container docker-count-1  Started
+ Container docker-db-1  Started
+ Container docker-db-1  Waiting
+ Container docker-biglog-1  Started
+ Container docker-db-1  Healthy
+ Container docker-web-1  Starting
+ Container docker-web-1  Started
+rc=0
+
+### web answers
+$ curl -fsS localhost:8081
+<h1>hello from compose</h1>
+rc=0
+
+### compose ps
+$ docker compose ps
+NAME              IMAGE                COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+docker-biglog-1   alpine:3.22          "sh -c 'yes 01234567…"   biglog    7 seconds ago   Up 3 seconds             
+docker-count-1    alpine:3.22          "sh -c 'i=0; while […"   count     7 seconds ago   Up 3 seconds             
+docker-db-1       postgres:17-alpine   "docker-entrypoint.s…"   db        7 seconds ago   Up 3 seconds (healthy)   5432/tcp
+docker-load-1     alpine:3.22          "sh -c 'dd if=/dev/z…"   load      7 seconds ago   Up 3 seconds             
+docker-web-1      nginx:1.29-alpine    "/docker-entrypoint.…"   web       3 seconds ago   Up Less than a second    0.0.0.0:8081->80/tcp, [::]:8081->80/tcp
+rc=0
+names: docker-count-1 docker-biglog-1 docker-load-1 docker-db-1 docker-web-1
+
+### log lines, one container (expect 1000)
+$ docker logs docker-count-1 2>&1 | grep -c line-
+1000
+rc=0
+
+### log tail
+$ docker logs --tail 2 docker-count-1
+line-999
+line-1000
+rc=0
+
+### log since, with timestamps
+$ docker logs --since 10m -t docker-count-1 2>&1 | tail -1
+2026-12-31T12:55:32.923058780Z line-1000
+rc=0
+
+### log follow, 2 seconds
+$ timeout 2 docker logs -f --tail 1 docker-count-1; true
+line-1000
+rc=0
+
+### logs, whole project (expect 1000 line- lines)
+$ docker compose logs 2>&1 | grep -c line-
+1000
+rc=0
+
+### logs, one service with tail
+$ docker compose logs --tail 2 count
+count-1  | line-999
+count-1  | line-1000
+rc=0
+
+### big log, lines still available (wrote 100000, limit 2x1MB)
+$ docker logs docker-biglog-1 2>&1 | grep -c 0123
+16590
+rc=0
+
+### log driver
+$ docker inspect -f '{{json .HostConfig.LogConfig}}' docker-biglog-1
+{"Type":"json-file","Config":{"max-file":"2","max-size":"1m"}}
+rc=0
+
+### stats, all containers
+$ docker stats --no-stream
+CONTAINER ID   NAME              CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+b878b9a0b733   docker-web-1      0.00%     4.703MiB / 7.244GiB   0.06%     1.72kB / 1.37kB   0B / 16.4kB   5
+11d292aa2444   docker-db-1       0.02%     21.51MiB / 7.244GiB   0.29%     1.46kB / 126B     0B / 81MB     6
+f705b9f17145   docker-count-1    0.00%     372KiB / 7.244GiB     0.00%     1.51kB / 126B     0B / 0B       1
+dfa5dbcaa58d   docker-load-1     49.78%    50.48MiB / 128MiB     39.43%    1.66kB / 126B     0B / 0B       1
+63fba5ea88f8   docker-biglog-1   0.00%     364KiB / 7.244GiB     0.00%     1.42kB / 126B     0B / 0B       1
+rc=0
+
+### stats, one container
+$ docker stats --no-stream docker-load-1
+CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O   PIDS
+dfa5dbcaa58d   docker-load-1   49.80%    50.48MiB / 128MiB   39.43%    1.66kB / 126B   0B / 0B     1
+rc=0
+
+### stats, json
+$ docker stats --no-stream --format '{{json .}}' docker-load-1
+{"BlockIO":"0B / 0B","CPUPerc":"51.14%","Container":"docker-load-1","ID":"dfa5dbcaa58d","MemPerc":"39.43%","MemUsage":"50.48MiB / 128MiB","Name":"docker-load-1","NetIO":"1.66kB / 126B","PIDs":"1"}
+rc=0
+
+### compose stats
+$ docker compose stats --no-stream
+CONTAINER ID   NAME              CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+b878b9a0b733   docker-web-1      0.00%     4.703MiB / 7.244GiB   0.06%     1.77kB / 1.41kB   0B / 24.6kB   5
+11d292aa2444   docker-db-1       0.02%     21.52MiB / 7.244GiB   0.29%     1.53kB / 126B     0B / 81.4MB   6
+f705b9f17145   docker-count-1    0.00%     372KiB / 7.244GiB     0.00%     1.51kB / 126B     0B / 0B       1
+dfa5dbcaa58d   docker-load-1     49.64%    50.48MiB / 128MiB     39.43%    1.73kB / 126B     0B / 0B       1
+63fba5ea88f8   docker-biglog-1   0.00%     364KiB / 7.244GiB     0.00%     1.42kB / 126B     0B / 0B       1
+rc=0
+
+### load container according to Linux (/sys/fs/cgroup/system.slice/docker-dfa5dbcaa58df6c86059960b6f6075a4897c15c02928861e4162aa6524850b2f.scope)
+memory=52928512 limit=134217728 cpu.max=50000 100000
+cpu_percent=49
+
+### health status
+$ docker inspect docker-db-1 | grep -A2 -m1 -E '"Health(check)?": *\{'
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+rc=0
+
+### exec
+$ docker exec docker-db-1 psql -U postgres -tc 'select 42'
+       42
+
+rc=0
+
+### copy a file out
+$ docker cp docker-web-1:/etc/nginx/nginx.conf ./x.conf && wc -l x.conf
+32 x.conf
+rc=0
+
+### top
+$ docker top docker-web-1
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                5765                5740                0                   13:55               ?                   00:00:00            nginx: master process nginx -g daemon off;
+syslog              6041                5765                0                   13:55               ?                   00:00:00            nginx: worker process
+syslog              6042                5765                0                   13:55               ?                   00:00:00            nginx: worker process
+syslog              6043                5765                0                   13:55               ?                   00:00:00            nginx: worker process
+syslog              6044                5765                0                   13:55               ?                   00:00:00            nginx: worker process
+rc=0
+
+### restart one service
+$ docker compose restart count
+ Container docker-count-1  Restarting
+ Container docker-count-1  Started
+rc=0
+
+### log lines after restart (expect 2000)
+$ docker logs docker-count-1 2>&1 | grep -c line-
+2000
+rc=0
+
+### change image, up again
+$ docker compose up -d
+ Container docker-biglog-1  Running
+ Container docker-count-1  Running
+ Container docker-load-1  Running
+ Container docker-db-1  Running
+ Container docker-web-1  Recreate
+ Container docker-web-1  Recreated
+ Container docker-db-1  Waiting
+ Container docker-db-1  Healthy
+ Container docker-web-1  Starting
+ Container docker-web-1  Started
+rc=0
+
+### image now used
+$ docker inspect -f '{{.Config.Image}}' docker-web-1; curl -fsS localhost:8081
+nginx:1.29.0-alpine
+<h1>hello from compose</h1>
+rc=0
+
+### disk use
+$ docker system df
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          4         3         626MB     532.6MB (85%)
+Containers      5         5         114.7kB   0B (0%)
+Local Volumes   1         1         40.42MB   0B (0%)
+Build Cache     0         0         0B        0B
+rc=0
+
+### stop
+$ docker compose stop
+ Container docker-load-1  Stopping
+ Container docker-web-1  Stopping
+ Container docker-count-1  Stopping
+ Container docker-biglog-1  Stopping
+ Container docker-count-1  Stopped
+ Container docker-biglog-1  Stopped
+ Container docker-load-1  Stopped
+ Container docker-web-1  Stopped
+ Container docker-db-1  Stopping
+ Container docker-db-1  Stopped
+rc=0
+
+### start
+$ docker compose start
+ Container docker-biglog-1  Starting
+ Container docker-count-1  Starting
+ Container docker-load-1  Starting
+ Container docker-db-1  Starting
+ Container docker-load-1  Started
+ Container docker-biglog-1  Started
+ Container docker-db-1  Started
+ Container docker-db-1  Waiting
+ Container docker-count-1  Started
+ Container docker-db-1  Healthy
+ Container docker-web-1  Starting
+ Container docker-web-1  Started
+rc=0
+
+### web answers after start
+$ curl -fsS localhost:8081
+<h1>hello from compose</h1>
+rc=0
+
+### stop again
+$ docker compose stop
+ Container docker-count-1  Stopping
+ Container docker-biglog-1  Stopping
+ Container docker-load-1  Stopping
+ Container docker-web-1  Stopping
+ Container docker-count-1  Stopped
+ Container docker-load-1  Stopped
+ Container docker-biglog-1  Stopped
+ Container docker-web-1  Stopped
+ Container docker-db-1  Stopping
+ Container docker-db-1  Stopped
+rc=0
+
+real	0m41.876s
+user	0m1.001s
+sys	0m0.942s

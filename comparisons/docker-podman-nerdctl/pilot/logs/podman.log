@@ -1,0 +1,239 @@
+
+### versions
+$ podman version | head -30; podman-compose version
+Client:        Podman Engine
+Version:       5.7.0
+API Version:   5.7.0
+Go Version:    go1.25.0
+Built:         Mon Feb 23 16:35:32 2026
+Build Origin:  Ubuntu
+OS/Arch:       linux/amd64
+podman version 5.7.0
+podman-compose version 1.5.0
+rc=0
+
+### compose up
+$ podman-compose up -d
+21303381acd3764ccc5b2317fdfd3c7b50dde228a34182d8231938f4321272c2
+62bee4601c084361f14868bf7c3fe3504836f0a5b1af9586b4cd067b5d6cdcd5
+c9abb430b21cdd85d20574496caaaa0148d586b595614f12c8559996c290743c
+ec3d0d31877843c0b4708bcd174d22f9d4e158e76fc0acd7e4415e51275651dd
+ad0fc9aa566f12b9fd0c4346d1e474c82c5337d3be0075751721a2eb7864cbb3
+f35c9d1c0f367e06243076b9e320adbcc1e67f0d714b06882fce319c324c7478
+podman_db_1
+podman_count_1
+podman_biglog_1
+podman_load_1
+podman_web_1
+rc=0
+
+### web answers
+$ curl -fsS localhost:8082
+<h1>hello from compose</h1>
+rc=0
+
+### compose ps
+$ podman-compose ps
+CONTAINER ID  IMAGE                                 COMMAND               CREATED        STATUS                  PORTS                 NAMES
+62bee4601c08  docker.io/library/postgres:17-alpine  postgres              6 seconds ago  Up 5 seconds (healthy)  5432/tcp              podman_db_1
+c9abb430b21c  docker.io/library/alpine:3.22         sh -c i=0; while ...  6 seconds ago  Up 5 seconds                                  podman_count_1
+ec3d0d318778  docker.io/library/alpine:3.22         sh -c yes 0123456...  6 seconds ago  Up 4 seconds                                  podman_biglog_1
+ad0fc9aa566f  docker.io/library/alpine:3.22         sh -c dd if=/dev/...  6 seconds ago  Up 4 seconds                                  podman_load_1
+f35c9d1c0f36  docker.io/library/nginx:1.29-alpine   nginx -g daemon o...  5 seconds ago  Up Less than a second   0.0.0.0:8082->80/tcp  podman_web_1
+rc=0
+names: podman_count_1 podman_biglog_1 podman_load_1 podman_db_1 podman_web_1
+
+### log lines, one container (expect 1000)
+$ podman logs podman_count_1 2>&1 | grep -c line-
+1000
+rc=0
+
+### log tail
+$ podman logs --tail 2 podman_count_1
+line-999
+line-1000
+rc=0
+
+### log since, with timestamps
+$ podman logs --since 10m -t podman_count_1 2>&1 | tail -1
+2026-12-31T13:55:33.943984000+01:00 line-1000
+rc=0
+
+### log follow, 2 seconds
+$ timeout 2 podman logs -f --tail 1 podman_count_1; true
+line-1000
+rc=0
+
+### logs, whole project (expect 1000 line- lines)
+$ podman-compose logs 2>&1 | grep -c line-
+1000
+rc=0
+
+### logs, one service with tail
+$ podman-compose logs --tail 2 count
+line-999
+line-1000
+rc=0
+
+### big log, lines still available (wrote 100000, limit 2x1MB)
+$ podman logs podman_biglog_1 2>&1 | grep -c 0123
+5813
+rc=0
+
+### log driver
+$ podman inspect -f '{{json .HostConfig.LogConfig}}' podman_biglog_1
+{"Type":"json-file","Config":null,"Path":"/home/tester/.local/share/containers/storage/overlay-containers/ec3d0d31877843c0b4708bcd174d22f9d4e158e76fc0acd7e4415e51275651dd/userdata/ctr.log","Tag":"","Size":"1MB"}
+rc=0
+
+### stats, all containers
+$ podman stats --no-stream
+ID            NAME             CPU %       MEM USAGE / LIMIT  MEM %       NET IO          BLOCK IO    PIDS        CPU TIME    AVG CPU %
+62bee4601c08  podman_db_1      14.59%      22.46MB / 7.778GB  0.29%       3.828kB / 628B  0B / 0B     6           1.203319s   14.59%
+c9abb430b21c  podman_count_1   0.56%       262.1kB / 7.778GB  0.00%       3.196kB / 628B  0B / 0B     1           43.474ms    0.56%
+ec3d0d318778  podman_biglog_1  1.05%       270.3kB / 7.778GB  0.00%       2.884kB / 628B  0B / 0B     1           77.342ms    1.05%
+ad0fc9aa566f  podman_load_1    50.61%      52.83MB / 134.2MB  39.36%      2.598kB / 628B  0B / 0B     1           3.530172s   50.61%
+f35c9d1c0f36  podman_web_1     1.71%       4.85MB / 7.778GB   0.06%       866B / 558B     0B / 0B     5           58.027ms    1.71%
+rc=0
+
+### stats, one container
+$ podman stats --no-stream podman_load_1
+ID            NAME           CPU %       MEM USAGE / LIMIT  MEM %       NET IO          BLOCK IO    PIDS        CPU TIME    AVG CPU %
+ad0fc9aa566f  podman_load_1  50.92%      52.83MB / 134.2MB  39.36%      2.598kB / 628B  0B / 0B     1           3.576151s   50.92%
+rc=0
+
+### stats, json
+$ podman stats --no-stream --format '{{json .}}' podman_load_1
+{"AvgCPU":50.598347910692475,"ContainerID":"ad0fc9aa566f12b9fd0c4346d1e474c82c5337d3be0075751721a2eb7864cbb3","Name":"podman_load_1","PerCPU":null,"CPU":50.598347910692475,"CPUNano":3579156000,"CPUSystemNano":49938,"SystemNano":1798721741782688523,"MemUsage":52826112,"MemLimit":134217728,"MemPerc":39.3585205078125,"Network":{"eth0":{"RxBytes":2598,"RxDropped":0,"RxErrors":0,"RxPackets":31,"TxBytes":628,"TxDropped":0,"TxErrors":0,"TxPackets":8}},"BlockInput":0,"BlockOutput":0,"PIDs":1,"UpTime":3579156000,"Duration":3579156000}
+rc=0
+
+### compose stats
+$ podman-compose stats --no-stream
+ID            NAME             CPU %       MEM USAGE / LIMIT  MEM %       NET IO          BLOCK IO    PIDS        CPU TIME    AVG CPU %
+62bee4601c08  podman_db_1      14.19%      22.46MB / 7.778GB  0.29%       3.828kB / 628B  0B / 0B     6           1.203366s   14.19%
+f35c9d1c0f36  podman_web_1     1.60%       4.85MB / 7.778GB   0.06%       866B / 558B     0B / 0B     5           58.027ms    1.60%
+c9abb430b21c  podman_count_1   0.54%       262.1kB / 7.778GB  0.00%       3.196kB / 628B  0B / 0B     1           43.474ms    0.54%
+ec3d0d318778  podman_biglog_1  1.02%       270.3kB / 7.778GB  0.00%       2.884kB / 628B  0B / 0B     1           77.342ms    1.02%
+ad0fc9aa566f  podman_load_1    50.84%      52.83MB / 134.2MB  39.36%      2.598kB / 628B  0B / 0B     1           3.666291s   50.84%
+rc=0
+
+### load container according to Linux (/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/user.slice/user-libpod_pod_21303381acd3764ccc5b2317fdfd3c7b50dde228a34182d8231938f4321272c2.slice/libpod-ad0fc9aa566f12b9fd0c4346d1e474c82c5337d3be0075751721a2eb7864cbb3.scope)
+memory=52834304 limit=134217728 cpu.max=50000 100000
+cpu_percent=50
+
+### health status
+$ podman inspect podman_db_1 | grep -A2 -m1 -E '"Health(check)?": *\{'
+               "Health": {
+                    "Status": "healthy",
+                    "FailingStreak": 0,
+rc=0
+
+### exec
+$ podman exec podman_db_1 psql -U postgres -tc 'select 42'
+       42
+
+rc=0
+
+### copy a file out
+$ podman cp podman_web_1:/etc/nginx/nginx.conf ./x.conf && wc -l x.conf
+32 x.conf
+rc=0
+
+### top
+$ podman top podman_web_1
+USER        PID         PPID        %CPU        ELAPSED       TTY         TIME        COMMAND
+root        1           0           0.000       6.494775281s  ?           0s          nginx: master process nginx -g daemon off; 
+nginx       30          1           0.000       6.494857333s  ?           0s          nginx: worker process 
+nginx       31          1           0.000       6.494899434s  ?           0s          nginx: worker process 
+nginx       32          1           0.000       6.494938745s  ?           0s          nginx: worker process 
+nginx       33          1           0.000       6.494996286s  ?           0s          nginx: worker process 
+rc=0
+
+### restart one service
+$ podman-compose restart count
+podman_count_1
+rc=0
+
+### log lines after restart (expect 2000)
+$ podman logs podman_count_1 2>&1 | grep -c line-
+2000
+rc=0
+
+### change image, up again
+$ podman-compose up -d
+
+
+podman_web_1
+podman_load_1
+podman_biglog_1
+podman_count_1
+podman_db_1
+21303381acd3764ccc5b2317fdfd3c7b50dde228a34182d8231938f4321272c2
+podman_back
+c6bfeaf5a010c5a0c2f384082c061c6bd34211e625f306d7bf9b6b62bd72c84a
+95d77380d677c12628c1ed746389f8229763903165b4a0915f719d645eab757f
+27f5ab5a35c2261d32fd032f503d35491777573186ae5922691d1b8522aca927
+d08716ef19422e1e78f8fecbc4b91264a0ae43c5459a49ed1cfe464a9074ea7d
+8aedd4d9a148bc003b85153e2ef52a21280a9d027ebaedc50012f91d86e6c49a
+f687f989fe2f25a58a888ec12a3b810843752ff8451067decd02becbce25bd93
+podman_db_1
+podman_count_1
+podman_biglog_1
+podman_load_1
+podman_web_1
+rc=0
+
+### image now used
+$ podman inspect -f '{{.Config.Image}}' podman_web_1; curl -fsS localhost:8082
+docker.io/library/nginx:1.29.0-alpine
+<h1>hello from compose</h1>
+rc=0
+
+### disk use
+$ podman system df
+TYPE           TOTAL       ACTIVE      SIZE        RECLAIMABLE
+Images         4           3           438.7MB     63.6MB (14%)
+Containers     5           5           54.12MB     0B (0%)
+Local Volumes  1           1           40.42MB     0B (0%)
+rc=0
+
+### stop
+$ podman-compose stop
+podman_biglog_1
+podman_web_1
+podman_load_1
+Error: removing container 27f5ab5a35c2261d32fd032f503d35491777573186ae5922691d1b8522aca927 network: 1 error occurred:
+	* rootless netns: kill network process: permission denied
+
+
+podman_db_1
+rc=0
+
+### start
+$ podman-compose start
+podman_count_1
+podman_db_1
+podman_biglog_1
+podman_web_1
+podman_load_1
+rc=0
+
+### web answers after start
+$ curl -fsS localhost:8082
+<h1>hello from compose</h1>
+rc=0
+
+### stop again
+$ podman-compose stop
+podman_web_1
+podman_biglog_1
+podman_load_1
+podman_count_1
+Error: removing container 95d77380d677c12628c1ed746389f8229763903165b4a0915f719d645eab757f network: 1 error occurred:
+	* rootless netns: kill network process: permission denied
+
+
+rc=0
+
+real	0m42.266s
+user	0m4.290s
+sys	0m3.231s

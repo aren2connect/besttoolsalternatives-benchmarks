@@ -6,6 +6,7 @@ Scripts, settings and raw results behind the hands-on comparisons on [besttoolsa
 |---|---|
 | [SQLite vs PostgreSQL vs MySQL](comparisons/sqlite-postgresql-mysql/) | 1.1, 30 December 2026 |
 | [Plausible vs Umami vs Matomo](comparisons/plausible-umami-matomo/) | 1.2, 31 December 2026 |
+| [Docker vs Podman vs nerdctl](comparisons/docker-podman-nerdctl/) | 1.3, 1 January 2027 |
 
 ## Who did what
 

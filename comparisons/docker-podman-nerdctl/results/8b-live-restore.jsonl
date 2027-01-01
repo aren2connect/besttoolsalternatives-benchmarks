@@ -1,0 +1,4 @@
+{"mode": "docker-root", "round": 1, "at": "2027-01-01T00:26:28+01:00", "event": "restart service", "rc": 0, "same_process": "yes", "failed_requests": 11, "requests": 410, "web_down_seconds": 0.36, "web_up_at_end": true}
+{"mode": "docker-root", "round": 1, "at": "2027-01-01T00:26:42+01:00", "event": "kill dockerd", "rc": 0, "same_process": "yes", "failed_requests": 11, "requests": 391, "web_down_seconds": 0.35, "web_up_at_end": true}
+{"mode": "docker-root", "round": 1, "at": "2027-01-01T00:26:56+01:00", "event": "restart containerd", "rc": 0, "same_process": "yes", "failed_requests": 0, "requests": 390, "web_down_seconds": 0.0, "web_up_at_end": true}
+{"mode": "docker-root", "round": 1, "at": "2027-01-01T00:27:22+01:00", "event": "reinstall package", "rc": 0, "same_process": "yes", "failed_requests": 10, "requests": 720, "web_down_seconds": 0.32, "web_up_at_end": true}

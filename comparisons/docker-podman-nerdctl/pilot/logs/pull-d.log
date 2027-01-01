@@ -1,0 +1,4 @@
+docker.io/library/postgres:17-alpine
+docker.io/library/nginx:1.29-alpine
+docker.io/library/nginx:1.29.0-alpine
+docker.io/library/alpine:3.22

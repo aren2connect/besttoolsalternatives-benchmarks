@@ -1,0 +1,41 @@
+# The 40 commands of test 10, chosen before the test. X is docker, podman or nerdctl; XC is docker compose, podman-compose or nerdctl compose.
+X pull nginx:1.29-alpine
+X images
+X run -d --name c1 -p 8081:80 --restart unless-stopped nginx:1.29-alpine
+X ps
+X ps -a --filter name=c1 --format '{{.Names}} {{.Status}}'
+X logs --tail 5 c1
+X logs --since 10m --timestamps c1
+X exec c1 nginx -v
+X inspect -f '{{.State.Status}}' c1
+X inspect -f '{{.NetworkSettings.IPAddress}}' c1
+X stats --no-stream
+X top c1
+X port c1
+X cp c1:/etc/nginx/nginx.conf /tmp/nginx.conf
+X diff c1
+X update --memory 128m --memory-swap 128m c1
+X update --restart always c1
+X pause c1
+X unpause c1
+X restart c1
+X rename c1 c2
+X commit c2 mycopy:1
+X stop c2
+X start c2
+X kill c2
+X wait c2
+X rm c2
+X volume create v1
+X run --rm -v v1:/data alpine:3.22 sh -c 'echo hi > /data/x'
+X volume inspect v1
+X network create n1
+X run -d --name c3 --network n1 --memory 64m --cpus 0.5 --health-cmd 'true' --health-interval 2s alpine:3.22 sleep 1000
+X network connect bridge c3
+X build -t mine:1 build
+X tag mine:1 mine:2
+X save -o /tmp/mine.tar mine:1
+X load -i /tmp/mine.tar
+X events --since 5m --until 0s
+X system df
+X system prune -af --volumes

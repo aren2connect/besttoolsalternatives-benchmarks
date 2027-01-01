@@ -1,0 +1,103 @@
+
+# podman-compose up -d
+podman_db_1
+podman_count_1
+podman_biglog_1
+podman_load_1
+podman_web_1
+rc=0 37.9s
+
+# curl -fsS localhost:8082
+<h1>hello from compose</h1>
+rc=0 0.0s
+
+# podman-compose exec -T db psql -U postgres -c 'create table keep(x int)'
+CREATE TABLE
+rc=0 0.6s
+
+# podman build -t mine:1 build
+STEP 4/4: CMD ["cat", "/hello.txt"]
+COMMIT mine:1
+--> 37082e8c0cc6
+Successfully tagged localhost/mine:1
+37082e8c0cc6e015ef0986cd27b0e71d7228b5e1c09b2dac65115792a788c191
+rc=0 2.8s
+
+# podman run --rm mine:1
+hello from my own image
+rc=0 1.1s
+
+# podman-compose down
+podman_biglog_1
+podman_count_1
+podman_db_1
+5842773b1bd1a79cf5842fa3d1ce4c6da7ce803143a4cae49a297f203b1883d9
+podman_back
+rc=0 2.6s
+
+# podman ps -a; podman volume ls; podman network ls
+CONTAINER ID  IMAGE       COMMAND     CREATED     STATUS      PORTS       NAMES
+DRIVER      VOLUME NAME
+local       podman_dbdata
+NETWORK ID    NAME        DRIVER
+2f259bab93aa  podman      bridge
+rc=0 0.1s
+
+# podman-compose up -d
+podman_db_1
+podman_count_1
+podman_biglog_1
+podman_load_1
+podman_web_1
+rc=0 3.8s
+
+# podman-compose exec -T db psql -U postgres -tc 'select count(*) from keep'
+     0
+
+rc=0 0.5s
+
+# podman-compose down -v
+podman_count_1
+podman_db_1
+podman_dbdata
+c686f5d74623398a88c23e2426ffb562495ab1424bcd8166cfac8d508ff4a3fc
+podman_back
+rc=0 2.5s
+
+# podman volume ls
+DRIVER      VOLUME NAME
+rc=0 0.0s
+
+# podman system prune -af
+812d47f806db497c53f9b47e76bdab38bcf5d724c69d3986df5ee4336c210559
+6bf72ebba655c38a579dc71662ff2be0c045bd46200d24bfc08d5e716929c916
+ec87668add03b5cd6d883da2a0dc9f06258f55f1994f3a4a5a7e651e5108a03e
+37082e8c0cc6e015ef0986cd27b0e71d7228b5e1c09b2dac65115792a788c191
+Total reclaimed space: 426.1MB
+rc=0 4.2s
+
+# podman system df
+TYPE           TOTAL       ACTIVE      SIZE        RECLAIMABLE
+Images         0           0           0B          0B (0%)
+Containers     0           0           0B          0B (0%)
+Local Volumes  0           0           0B          0B (0%)
+rc=0 0.1s
+
+# podman-compose up -d
+Copying blob sha256:82736a35d0e7f1309edc13d09115410b81542cf8b91afff80deeace02b6f2f26
+Copying blob sha256:781ff50d2644f74714c0d5a4ffa3447bbfd4b293cfb1dc6a637722ae24c89241
+Copying blob sha256:4a8b0b2a5b1937755263ac7ac4ee26db2906c13a5d70f1fb1875ba8e370cdd8f
+Copying blob sha256:612c0c1df4c55a0bf145f84df03cb28de505e6a52fb8e49c9da7b143fc00ad2d
+Copying config sha256:812d47f806db497c53f9b47e76bdab38bcf5d724c69d3986df5ee4336c210559
+Writing manifest to image destination
+8007d28ac2ec0de1e1772bbcd327e2954281c69c1c5af9bb1a88bf3d2f0d41e2
+podman_db_1
+podman_count_1
+podman_biglog_1
+podman_load_1
+podman_web_1
+rc=0 36.9s
+
+# curl -fsS localhost:8082
+<h1>hello from compose</h1>
+rc=0 0.0s

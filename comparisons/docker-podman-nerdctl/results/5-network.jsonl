@@ -1,0 +1,60 @@
+{"mode": "docker-root", "round": 1, "at": "2026-12-31T17:07:48+01:00", "into_gbit": 39.6204766027211, "out_gbit": 38.39836946751123, "between_containers_gbit": 39.39770733086414}
+{"mode": "docker-root", "round": 1, "at": "2026-12-31T17:07:48+01:00", "web_requests_per_second": 13548.87, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "docker-rootless", "round": 1, "at": "2026-12-31T17:10:12+01:00", "into_gbit": 29.761766126415967, "out_gbit": 16.756609739441007, "between_containers_gbit": 38.95748326692889}
+{"mode": "docker-rootless", "round": 1, "at": "2026-12-31T17:10:15+01:00", "web_requests_per_second": 3829.33, "p50_ms": 2, "p99_ms": 5, "failed": 0}
+{"mode": "nerdctl-root", "round": 1, "at": "2026-12-31T17:20:07+01:00", "into_gbit": 39.36555278485448, "out_gbit": 40.606265420291656, "between_containers_gbit": 42.87071175105453}
+{"mode": "nerdctl-root", "round": 1, "at": "2026-12-31T17:20:08+01:00", "web_requests_per_second": 13354.24, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "nerdctl-rootless", "round": 1, "at": "2026-12-31T17:23:30+01:00", "into_gbit": 42.10609661266525, "out_gbit": 33.720303832705234, "between_containers_gbit": 42.89111158563163}
+{"mode": "nerdctl-rootless", "round": 1, "at": "2026-12-31T17:23:32+01:00", "web_requests_per_second": 5097.27, "p50_ms": 2, "p99_ms": 4, "failed": 0}
+{"mode": "podman-root", "round": 1, "at": "2026-12-31T17:13:32+01:00", "into_gbit": 35.15806756403153, "out_gbit": 35.20230922475617, "between_containers_gbit": 38.82544231078272}
+{"mode": "podman-root", "round": 1, "at": "2026-12-31T17:13:33+01:00", "web_requests_per_second": 14258.68, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "podman-rootless", "round": 1, "at": "2026-12-31T17:16:13+01:00", "into_gbit": 44.87724607347117, "out_gbit": 46.69664813072667, "between_containers_gbit": 39.972790189289256}
+{"mode": "podman-rootless", "round": 1, "at": "2026-12-31T17:16:14+01:00", "web_requests_per_second": 6455.17, "p50_ms": 1, "p99_ms": 3, "failed": 0}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T17:42:52+01:00", "into_gbit": 35.8323126043364, "out_gbit": 32.34176594661982, "between_containers_gbit": 34.9875365063957}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T17:42:53+01:00", "web_requests_per_second": 12733.03, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T17:40:07+01:00", "into_gbit": 28.947376519395085, "out_gbit": 27.192987362620055, "between_containers_gbit": 35.57291164563563}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T17:40:10+01:00", "web_requests_per_second": 4071.6, "p50_ms": 2, "p99_ms": 5, "failed": 0}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T17:37:16+01:00", "into_gbit": 35.878703083718065, "out_gbit": 33.32391064945452, "between_containers_gbit": 33.673387648302075}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T17:37:17+01:00", "web_requests_per_second": 14121.86, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T17:33:30+01:00", "into_gbit": 36.8533010883579, "out_gbit": 33.40985838333936, "between_containers_gbit": 35.935413149552694}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T17:33:32+01:00", "web_requests_per_second": 5506.87, "p50_ms": 2, "p99_ms": 4, "failed": 0}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T17:29:23+01:00", "into_gbit": 35.86064126572668, "out_gbit": 34.55027841297913, "between_containers_gbit": 40.06279098458885}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T17:29:24+01:00", "web_requests_per_second": 13106.62, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T17:26:36+01:00", "into_gbit": 44.771935074623705, "out_gbit": 43.9620506971958, "between_containers_gbit": 38.15369195286917}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T17:26:38+01:00", "web_requests_per_second": 7247.14, "p50_ms": 1, "p99_ms": 3, "failed": 0}
+{"mode": "docker-root", "round": 3, "at": "2026-12-31T17:53:09+01:00", "into_gbit": 39.724793287100844, "out_gbit": 33.35983996588893, "between_containers_gbit": 27.066035742407102}
+{"mode": "docker-root", "round": 3, "at": "2026-12-31T17:53:10+01:00", "web_requests_per_second": 12899.18, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "docker-rootless", "round": 3, "at": "2026-12-31T17:55:44+01:00", "into_gbit": 32.79971874268173, "out_gbit": 33.57187640038112, "between_containers_gbit": 38.723455573866254}
+{"mode": "docker-rootless", "round": 3, "at": "2026-12-31T17:55:47+01:00", "web_requests_per_second": 3649.71, "p50_ms": 2, "p99_ms": 8, "failed": 0}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T17:46:51+01:00", "into_gbit": 34.69841199262656, "out_gbit": 32.647812264260374, "between_containers_gbit": 34.91093494671115}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T17:46:52+01:00", "web_requests_per_second": 14424.91, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T17:50:24+01:00", "into_gbit": 33.49358013195149, "out_gbit": 33.50452233553984, "between_containers_gbit": 42.05709099606493}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T17:50:26+01:00", "web_requests_per_second": 4866.65, "p50_ms": 2, "p99_ms": 6, "failed": 0}
+{"mode": "podman-root", "round": 3, "at": "2026-12-31T17:59:03+01:00", "into_gbit": 40.5225418580438, "out_gbit": 37.6658502682912, "between_containers_gbit": 43.21448697032903}
+{"mode": "podman-root", "round": 3, "at": "2026-12-31T17:59:04+01:00", "web_requests_per_second": 14418.61, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "podman-rootless", "round": 3, "at": "2026-12-31T18:01:56+01:00", "into_gbit": 46.5044487452216, "out_gbit": 48.0300066806745, "between_containers_gbit": 44.59207487766774}
+{"mode": "podman-rootless", "round": 3, "at": "2026-12-31T18:01:57+01:00", "web_requests_per_second": 6260.07, "p50_ms": 1, "p99_ms": 4, "failed": 0}
+{"mode": "docker-root", "round": 4, "at": "2026-12-31T18:07:28+01:00", "into_gbit": 34.762581603658305, "out_gbit": 39.05981399347773, "between_containers_gbit": 34.6720677470066}
+{"mode": "docker-root", "round": 4, "at": "2026-12-31T18:07:29+01:00", "web_requests_per_second": 11366.87, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "docker-rootless", "round": 4, "at": "2026-12-31T18:04:55+01:00", "into_gbit": 36.29901461727307, "out_gbit": 23.6347737661171, "between_containers_gbit": 39.81559287193453}
+{"mode": "docker-rootless", "round": 4, "at": "2026-12-31T18:04:57+01:00", "web_requests_per_second": 3949.51, "p50_ms": 2, "p99_ms": 6, "failed": 0}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T18:21:29+01:00", "into_gbit": 25.5087226234553, "out_gbit": 34.67590463317684, "between_containers_gbit": 39.37303164004775}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T18:21:30+01:00", "web_requests_per_second": 12702.14, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T18:17:43+01:00", "into_gbit": 35.48052069869593, "out_gbit": 14.397653805679937, "between_containers_gbit": 37.394182739381186}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T18:17:45+01:00", "web_requests_per_second": 5028.23, "p50_ms": 2, "p99_ms": 4, "failed": 0}
+{"mode": "podman-root", "round": 4, "at": "2026-12-31T18:13:33+01:00", "into_gbit": 40.41485430434115, "out_gbit": 34.8614192629838, "between_containers_gbit": 43.29720641267437}
+{"mode": "podman-root", "round": 4, "at": "2026-12-31T18:13:33+01:00", "web_requests_per_second": 14192.27, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "podman-rootless", "round": 4, "at": "2026-12-31T18:10:40+01:00", "into_gbit": 44.10275406818774, "out_gbit": 53.37372715300514, "between_containers_gbit": 45.264978891961036}
+{"mode": "podman-rootless", "round": 4, "at": "2026-12-31T18:10:42+01:00", "web_requests_per_second": 7084.95, "p50_ms": 1, "p99_ms": 3, "failed": 0}
+{"mode": "docker-root", "round": 5, "at": "2026-12-31T18:38:23+01:00", "into_gbit": 33.18378824142729, "out_gbit": 36.15875103279062, "between_containers_gbit": 35.82643446563479}
+{"mode": "docker-root", "round": 5, "at": "2026-12-31T18:38:24+01:00", "web_requests_per_second": 12930.86, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "docker-rootless", "round": 5, "at": "2026-12-31T18:40:56+01:00", "into_gbit": 16.447898479141525, "out_gbit": 30.172027936396198, "between_containers_gbit": 33.44157164229762}
+{"mode": "docker-rootless", "round": 5, "at": "2026-12-31T18:40:59+01:00", "web_requests_per_second": 3673.18, "p50_ms": 3, "p99_ms": 6, "failed": 0}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T18:31:43+01:00", "into_gbit": 42.0162073741587, "out_gbit": 38.04606727899065, "between_containers_gbit": 39.049833874701626}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T18:31:44+01:00", "web_requests_per_second": 13859.36, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T18:35:24+01:00", "into_gbit": 33.93777831058576, "out_gbit": 19.50886737903457, "between_containers_gbit": 37.761758543118155}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T18:35:26+01:00", "web_requests_per_second": 4693.43, "p50_ms": 2, "p99_ms": 5, "failed": 0}
+{"mode": "podman-root", "round": 5, "at": "2026-12-31T18:24:40+01:00", "into_gbit": 37.52091762548386, "out_gbit": 38.27025111814203, "between_containers_gbit": 44.579122720149954}
+{"mode": "podman-root", "round": 5, "at": "2026-12-31T18:24:41+01:00", "web_requests_per_second": 13170.35, "p50_ms": 1, "p99_ms": 1, "failed": 0}
+{"mode": "podman-rootless", "round": 5, "at": "2026-12-31T18:27:33+01:00", "into_gbit": 49.48100861303712, "out_gbit": 41.438645202089, "between_containers_gbit": 42.1244219603656}
+{"mode": "podman-rootless", "round": 5, "at": "2026-12-31T18:27:35+01:00", "web_requests_per_second": 6428.93, "p50_ms": 1, "p99_ms": 3, "failed": 0}

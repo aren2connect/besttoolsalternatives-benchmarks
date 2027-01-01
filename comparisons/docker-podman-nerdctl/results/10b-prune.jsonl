@@ -1,0 +1,24 @@
+{"mode": "docker-root", "round": 3, "at": "2026-12-31T20:03:14+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "docker-root", "round": 3, "at": "2026-12-31T20:03:18+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "docker-rootless", "round": 3, "at": "2026-12-31T20:05:00+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "docker-rootless", "round": 3, "at": "2026-12-31T20:05:03+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T20:07:37+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T20:07:42+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T20:09:52+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T20:09:55+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "podman-root", "round": 3, "at": "2026-12-31T19:55:46+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "podman-root", "round": 3, "at": "2026-12-31T19:57:56+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": false}
+{"mode": "podman-rootless", "round": 3, "at": "2026-12-31T20:00:15+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "podman-rootless", "round": 3, "at": "2026-12-31T20:00:17+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": false}
+{"mode": "docker-root", "round": 4, "at": "2026-12-31T20:19:26+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "docker-root", "round": 4, "at": "2026-12-31T20:19:29+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "docker-rootless", "round": 4, "at": "2026-12-31T20:16:49+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "docker-rootless", "round": 4, "at": "2026-12-31T20:16:52+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T20:14:30+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T20:14:33+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T20:12:09+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T20:12:12+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": true}
+{"mode": "podman-root", "round": 4, "at": "2026-12-31T20:24:36+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "podman-root", "round": 4, "at": "2026-12-31T20:24:38+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": false}
+{"mode": "podman-rootless", "round": 4, "at": "2026-12-31T20:22:14+01:00", "command": "system prune -af", "rc": 0, "named_volume_still_there": true}
+{"mode": "podman-rootless", "round": 4, "at": "2026-12-31T20:22:16+01:00", "command": "system prune -af --volumes", "rc": 0, "named_volume_still_there": false}

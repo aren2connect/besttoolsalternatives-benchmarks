@@ -1,0 +1,8 @@
+{"test": "journald fast", "mode": "podman-root", "written": 200000, "kept": 37500, "journal": ""}
+{"test": "journald 5000 per 16 s", "mode": "podman-root", "written": 200000, "kept": 200000}
+{"test": "k8s-file fast", "mode": "podman-root", "written": 200000, "kept": 200000}
+{"test": "filter always", "mode": "podman-root", "matches_while_running": "al ", "matches_after_stop": "al ", "running_after_start_all": "al ", "after_kill": "Exited (137) 2 seconds ago"}
+{"test": "journald fast", "mode": "podman-rootless", "written": 200000, "kept": 37484, "journal": ""}
+{"test": "journald 5000 per 16 s", "mode": "podman-rootless", "written": 200000, "kept": 195000}
+{"test": "k8s-file fast", "mode": "podman-rootless", "written": 200000, "kept": 200000}
+{"test": "filter always", "mode": "podman-rootless", "matches_while_running": "al ", "matches_after_stop": "al ", "running_after_start_all": "al ", "after_kill": "Exited (137) 2 seconds ago"}

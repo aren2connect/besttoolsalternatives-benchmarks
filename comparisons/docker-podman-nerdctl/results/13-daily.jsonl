@@ -1,0 +1,324 @@
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:28+01:00", "task": "start project", "rc": 0, "seconds": 3.506774489, "output_lines": 26}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:28+01:00", "task": "web page answers", "rc": 0}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:28+01:00", "task": "status of project", "rc": 0, "seconds": 0.110640545, "output_lines": 6}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:28+01:00", "task": "enter container", "rc": 0, "seconds": 0.073003769, "output_lines": 1}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:28+01:00", "task": "copy file out", "rc": 0, "seconds": 0.027724692, "output_lines": 0}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:28+01:00", "task": "write to database", "rc": 0, "seconds": 0.139571456, "output_lines": 1}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:33+01:00", "task": "change image and up", "rc": 0, "seconds": 1.033165241, "output_lines": 10}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:36+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.5, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:37+01:00", "task": "change setting and up", "rc": 0, "seconds": 0.692061132, "output_lines": 10}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:39+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:40+01:00", "task": "disk use", "rc": 0, "seconds": 0.144768128, "output_lines": 5}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:41+01:00", "task": "down", "rc": 0, "seconds": 1.051247736, "output_lines": 22}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:41+01:00", "task": "volume still there", "rc": 0, "seconds": 0.02804312, "output_lines": 1}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:44+01:00", "task": "start again", "rc": 0, "seconds": 3.717772536, "output_lines": 24}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:48+01:00", "task": "data still there", "rc": 0, "seconds": 0.130861711, "output_lines": 1}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:49+01:00", "task": "down -v", "rc": 0, "seconds": 0.88318154, "output_lines": 24}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:49+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.026612936, "output_lines": 0}
+{"mode": "docker-root", "round": 2, "at": "2026-12-31T19:49:49+01:00", "task": "containers left", "rc": 0, "seconds": 0.023951663, "output_lines": 0}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:16+01:00", "task": "start project", "rc": 0, "seconds": 5.721815307, "output_lines": 26}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:16+01:00", "task": "web page answers", "rc": 0}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:16+01:00", "task": "status of project", "rc": 0, "seconds": 0.149143018, "output_lines": 6}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:17+01:00", "task": "enter container", "rc": 0, "seconds": 0.08234604, "output_lines": 1}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:17+01:00", "task": "copy file out", "rc": 0, "seconds": 0.0272797, "output_lines": 0}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:17+01:00", "task": "write to database", "rc": 0, "seconds": 0.148931924, "output_lines": 1}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:23+01:00", "task": "change image and up", "rc": 0, "seconds": 1.002986486, "output_lines": 10}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:25+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 1.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:27+01:00", "task": "change setting and up", "rc": 0, "seconds": 0.76550248, "output_lines": 10}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:29+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:29+01:00", "task": "disk use", "rc": 0, "seconds": 0.156806033, "output_lines": 5}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:30+01:00", "task": "down", "rc": 0, "seconds": 1.012649646, "output_lines": 22}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:30+01:00", "task": "volume still there", "rc": 0, "seconds": 0.02951238, "output_lines": 1}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:34+01:00", "task": "start again", "rc": 0, "seconds": 3.817026964, "output_lines": 24}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:37+01:00", "task": "data still there", "rc": 0, "seconds": 0.126428842, "output_lines": 1}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:38+01:00", "task": "down -v", "rc": 0, "seconds": 1.086417192, "output_lines": 24}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:38+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.027798422, "output_lines": 0}
+{"mode": "docker-rootless", "round": 2, "at": "2026-12-31T19:44:38+01:00", "task": "containers left", "rc": 0, "seconds": 0.027674968, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:43+01:00", "task": "start project", "rc": 0, "seconds": 4.282454888, "output_lines": 22}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:43+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:43+01:00", "task": "status of project", "rc": 0, "seconds": 0.054394289, "output_lines": 6}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:43+01:00", "task": "enter container", "rc": 0, "seconds": 0.061600376, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:44+01:00", "task": "copy file out", "rc": 0, "seconds": 0.03409351, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:44+01:00", "task": "write to database", "rc": 0, "seconds": 0.142123812, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:51+01:00", "task": "change image and up", "rc": 0, "seconds": 3.203702328, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:53+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 2.7, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:55+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.049521023, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:57+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:25:57+01:00", "task": "disk use", "rc": 0, "seconds": 0.091777546, "output_lines": 5}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:05+01:00", "task": "down", "rc": 0, "seconds": 7.795644752, "output_lines": 15}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:05+01:00", "task": "volume still there", "rc": 0, "seconds": 0.024331923, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:08+01:00", "task": "start again", "rc": 0, "seconds": 2.805489577, "output_lines": 21}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:11+01:00", "task": "data still there", "rc": 0, "seconds": 0.124613966, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:19+01:00", "task": "down -v", "rc": 0, "seconds": 7.829388033, "output_lines": 16}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:19+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.024241281, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 2, "at": "2026-12-31T19:26:19+01:00", "task": "containers left", "rc": 0, "seconds": 0.023971945, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:18+01:00", "task": "start project", "rc": 0, "seconds": 3.253582076, "output_lines": 22}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:18+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:18+01:00", "task": "status of project", "rc": 0, "seconds": 0.073585944, "output_lines": 6}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:18+01:00", "task": "enter container", "rc": 0, "seconds": 0.081420866, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:18+01:00", "task": "copy file out", "rc": 0, "seconds": 0.031417961, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:18+01:00", "task": "write to database", "rc": 0, "seconds": 0.137135872, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:24+01:00", "task": "change image and up", "rc": 1, "seconds": 0.608278153, "output_lines": 15}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:48+01:00", "task": "after change image", "containers_replaced": 0, "of": 5, "web_down_seconds": 24.2, "web_image": ""}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:51+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.724642484, "output_lines": 19}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:53+01:00", "task": "after change setting", "containers_replaced": 1, "of": 4, "web_down_seconds": 2.7, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:19:53+01:00", "task": "disk use", "rc": 0, "seconds": 0.104235029, "output_lines": 5}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:03+01:00", "task": "down", "rc": 0, "seconds": 10.022697815, "output_lines": 15}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:03+01:00", "task": "volume still there", "rc": 0, "seconds": 0.037328094, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:07+01:00", "task": "start again", "rc": 0, "seconds": 4.00697436, "output_lines": 21}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:10+01:00", "task": "data still there", "rc": 0, "seconds": 0.123371773, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:18+01:00", "task": "down -v", "rc": 0, "seconds": 7.968132365, "output_lines": 16}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:18+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.038353479, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 2, "at": "2026-12-31T19:20:18+01:00", "task": "containers left", "rc": 0, "seconds": 0.040313995, "output_lines": 0}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:11+01:00", "task": "start project", "rc": 0, "seconds": 3.621114023, "output_lines": 11}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:11+01:00", "task": "web page answers", "rc": 0}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:11+01:00", "task": "status of project", "rc": 0, "seconds": 0.140064064, "output_lines": 6}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:12+01:00", "task": "enter container", "rc": 0, "seconds": 0.408586701, "output_lines": 1}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:12+01:00", "task": "copy file out", "rc": 0, "seconds": 0.100919844, "output_lines": 0}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:12+01:00", "task": "write to database", "rc": 0, "seconds": 0.358741314, "output_lines": 1}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:23+01:00", "task": "change image and up", "rc": 0, "seconds": 6.959789703, "output_lines": 23}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:25+01:00", "task": "after change image", "containers_replaced": 5, "of": 5, "web_down_seconds": 5.5, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:33+01:00", "task": "change setting and up", "rc": 0, "seconds": 6.856001111, "output_lines": 23}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:35+01:00", "task": "after change setting", "containers_replaced": 5, "of": 5, "web_down_seconds": 6.1, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:35+01:00", "task": "disk use", "rc": 0, "seconds": 0.038285269, "output_lines": 4}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:38+01:00", "task": "down", "rc": 0, "seconds": 2.218488117, "output_lines": 12}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:38+01:00", "task": "volume still there", "rc": 0, "seconds": 0.026766232, "output_lines": 1}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:41+01:00", "task": "start again", "rc": 0, "seconds": 3.326263553, "output_lines": 11}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:44+01:00", "task": "data still there", "rc": 0, "seconds": 0.330802125, "output_lines": 1}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:46+01:00", "task": "down -v", "rc": 0, "seconds": 1.757259022, "output_lines": 13}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:46+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.024003828, "output_lines": 0}
+{"mode": "podman-root", "round": 2, "at": "2026-12-31T19:38:46+01:00", "task": "containers left", "rc": 0, "seconds": 0.024160132, "output_lines": 0}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:11+01:00", "task": "start project", "rc": 0, "seconds": 4.395890262, "output_lines": 11}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:11+01:00", "task": "web page answers", "rc": 0}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:11+01:00", "task": "status of project", "rc": 0, "seconds": 0.147205329, "output_lines": 6}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:12+01:00", "task": "enter container", "rc": 0, "seconds": 0.203196958, "output_lines": 1}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:12+01:00", "task": "copy file out", "rc": 0, "seconds": 0.105638696, "output_lines": 0}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:12+01:00", "task": "write to database", "rc": 0, "seconds": 0.342762229, "output_lines": 1}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:22+01:00", "task": "change image and up", "rc": 0, "seconds": 6.378386853, "output_lines": 24}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:24+01:00", "task": "after change image", "containers_replaced": 5, "of": 5, "web_down_seconds": 6.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:34+01:00", "task": "change setting and up", "rc": 0, "seconds": 8.545344982, "output_lines": 24}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:36+01:00", "task": "after change setting", "containers_replaced": 5, "of": 5, "web_down_seconds": 8.2, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:36+01:00", "task": "disk use", "rc": 0, "seconds": 0.069710275, "output_lines": 4}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:38+01:00", "task": "down", "rc": 0, "seconds": 1.695947122, "output_lines": 13}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:38+01:00", "task": "volume still there", "rc": 0, "seconds": 0.039162164, "output_lines": 1}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:42+01:00", "task": "start again", "rc": 0, "seconds": 4.105409596, "output_lines": 11}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:45+01:00", "task": "data still there", "rc": 0, "seconds": 0.316402305, "output_lines": 1}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:47+01:00", "task": "down -v", "rc": 0, "seconds": 1.760572615, "output_lines": 14}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:47+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.03896174, "output_lines": 0}
+{"mode": "podman-rootless", "round": 2, "at": "2026-12-31T19:32:47+01:00", "task": "containers left", "rc": 0, "seconds": 0.040198919, "output_lines": 0}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:20+01:00", "task": "start project", "rc": 0, "seconds": 8.928303895, "output_lines": 26}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:20+01:00", "task": "web page answers", "rc": 0}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:20+01:00", "task": "status of project", "rc": 0, "seconds": 0.25814668, "output_lines": 6}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:21+01:00", "task": "enter container", "rc": 0, "seconds": 0.089393704, "output_lines": 1}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:21+01:00", "task": "copy file out", "rc": 0, "seconds": 0.028372727, "output_lines": 0}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:21+01:00", "task": "write to database", "rc": 0, "seconds": 0.231099386, "output_lines": 1}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:25+01:00", "task": "change image and up", "rc": 0, "seconds": 1.305201656, "output_lines": 10}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:27+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.8, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:29+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.016896654, "output_lines": 10}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:32+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:33+01:00", "task": "disk use", "rc": 0, "seconds": 0.937051022, "output_lines": 5}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:34+01:00", "task": "down", "rc": 0, "seconds": 1.337463368, "output_lines": 22}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:34+01:00", "task": "volume still there", "rc": 0, "seconds": 0.044808195, "output_lines": 1}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:43+01:00", "task": "start again", "rc": 0, "seconds": 8.817346448, "output_lines": 24}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:46+01:00", "task": "data still there", "rc": 0, "seconds": 0.210093357, "output_lines": 1}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:48+01:00", "task": "down -v", "rc": 0, "seconds": 1.479747053, "output_lines": 24}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:48+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.030781956, "output_lines": 0}
+{"mode": "docker-root", "round": 3, "at": "2027-01-01T03:19:48+01:00", "task": "containers left", "rc": 0, "seconds": 0.056537789, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:28+01:00", "task": "start project", "rc": 0, "seconds": 3.161860302, "output_lines": 22}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:28+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:28+01:00", "task": "status of project", "rc": 0, "seconds": 0.062772509, "output_lines": 6}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:28+01:00", "task": "enter container", "rc": 0, "seconds": 0.065537313, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:28+01:00", "task": "copy file out", "rc": 0, "seconds": 0.031507397, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:28+01:00", "task": "write to database", "rc": 1, "seconds": 0.106096069, "output_lines": 3}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:34+01:00", "task": "change image and up", "rc": 0, "seconds": 1.502364877, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:37+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 1.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:39+01:00", "task": "change setting and up", "rc": 0, "seconds": 0.984145206, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:41+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:41+01:00", "task": "disk use", "rc": 0, "seconds": 0.09443242, "output_lines": 5}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:49+01:00", "task": "down", "rc": 0, "seconds": 7.73725659, "output_lines": 15}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:49+01:00", "task": "volume still there", "rc": 0, "seconds": 0.024237929, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:51+01:00", "task": "start again", "rc": 0, "seconds": 2.520783514, "output_lines": 21}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:43:54+01:00", "task": "data still there", "rc": 1, "seconds": 0.092141177, "output_lines": 4}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:44:02+01:00", "task": "down -v", "rc": 0, "seconds": 7.826166202, "output_lines": 16}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:44:02+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.025732144, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 3, "at": "2026-12-31T21:44:02+01:00", "task": "containers left", "rc": 0, "seconds": 0.023824339, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:14+01:00", "task": "start project", "rc": 0, "seconds": 3.671803918, "output_lines": 22}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:15+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:15+01:00", "task": "status of project", "rc": 0, "seconds": 0.06771039, "output_lines": 6}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:15+01:00", "task": "enter container", "rc": 0, "seconds": 0.082923088, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:15+01:00", "task": "copy file out", "rc": 0, "seconds": 0.034831177, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:15+01:00", "task": "write to database", "rc": 0, "seconds": 0.130848735, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:23+01:00", "task": "change image and up", "rc": 1, "seconds": 0.851104263, "output_lines": 15}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:47+01:00", "task": "after change image", "containers_replaced": 0, "of": 6, "web_down_seconds": 24.3, "web_image": ""}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:49+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.643318529, "output_lines": 19}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:51+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 1.7, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:42:51+01:00", "task": "disk use", "rc": 0, "seconds": 0.136982403, "output_lines": 5}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:01+01:00", "task": "down", "rc": 0, "seconds": 9.973556413, "output_lines": 15}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:02+01:00", "task": "volume still there", "rc": 0, "seconds": 0.039065413, "output_lines": 2}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:04+01:00", "task": "start again", "rc": 0, "seconds": 2.7921559, "output_lines": 21}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:07+01:00", "task": "data still there", "rc": 0, "seconds": 0.117605159, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:15+01:00", "task": "down -v", "rc": 0, "seconds": 7.877583997, "output_lines": 16}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:15+01:00", "task": "volume is gone", "rc": 1, "seconds": 0.03725311, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 3, "at": "2026-12-31T21:43:15+01:00", "task": "containers left", "rc": 1, "seconds": 0.03769323, "output_lines": 0}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:07+01:00", "task": "start project", "rc": 0, "seconds": 9.71606126, "output_lines": 11}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:07+01:00", "task": "web page answers", "rc": 0}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:07+01:00", "task": "status of project", "rc": 0, "seconds": 0.342592163, "output_lines": 6}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:08+01:00", "task": "enter container", "rc": 0, "seconds": 0.274916187, "output_lines": 1}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:08+01:00", "task": "copy file out", "rc": 0, "seconds": 0.204173503, "output_lines": 0}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:08+01:00", "task": "write to database", "rc": 0, "seconds": 0.423169773, "output_lines": 1}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:18+01:00", "task": "change image and up", "rc": 0, "seconds": 7.379344262, "output_lines": 24}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:20+01:00", "task": "after change image", "containers_replaced": 5, "of": 5, "web_down_seconds": 6.9, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:28+01:00", "task": "change setting and up", "rc": 0, "seconds": 6.608530605, "output_lines": 24}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:30+01:00", "task": "after change setting", "containers_replaced": 5, "of": 5, "web_down_seconds": 5.8, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:31+01:00", "task": "disk use", "rc": 0, "seconds": 0.222535698, "output_lines": 4}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:38+01:00", "task": "down", "rc": 0, "seconds": 6.993438082, "output_lines": 13}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:38+01:00", "task": "volume still there", "rc": 0, "seconds": 0.042776356, "output_lines": 2}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:42+01:00", "task": "start again", "rc": 0, "seconds": 4.158138495, "output_lines": 11}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:45+01:00", "task": "data still there", "rc": 0, "seconds": 0.469052877, "output_lines": 1}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:48+01:00", "task": "down -v", "rc": 0, "seconds": 2.411042671, "output_lines": 14}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:48+01:00", "task": "volume is gone", "rc": 1, "seconds": 0.062524312, "output_lines": 1}
+{"mode": "podman-rootless", "round": 3, "at": "2027-01-01T03:22:48+01:00", "task": "containers left", "rc": 0, "seconds": 0.040853533, "output_lines": 0}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:07+01:00", "task": "start project", "rc": 0, "seconds": 6.982339735, "output_lines": 26}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:07+01:00", "task": "web page answers", "rc": 0}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:07+01:00", "task": "status of project", "rc": 0, "seconds": 0.137415344, "output_lines": 6}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:08+01:00", "task": "enter container", "rc": 0, "seconds": 0.112282024, "output_lines": 1}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:08+01:00", "task": "copy file out", "rc": 0, "seconds": 0.047339164, "output_lines": 0}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:08+01:00", "task": "write to database", "rc": 0, "seconds": 0.196257685, "output_lines": 1}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:12+01:00", "task": "change image and up", "rc": 0, "seconds": 1.219762402, "output_lines": 10}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:14+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.6, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:16+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.143190941, "output_lines": 10}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:19+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:20+01:00", "task": "disk use", "rc": 0, "seconds": 1.044455775, "output_lines": 5}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:21+01:00", "task": "down", "rc": 0, "seconds": 1.310757278, "output_lines": 22}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:21+01:00", "task": "volume still there", "rc": 0, "seconds": 0.028929202, "output_lines": 1}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:25+01:00", "task": "start again", "rc": 0, "seconds": 4.139482068, "output_lines": 24}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:29+01:00", "task": "data still there", "rc": 0, "seconds": 0.18575777, "output_lines": 1}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:30+01:00", "task": "down -v", "rc": 0, "seconds": 1.748936075, "output_lines": 24}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:30+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.030601023, "output_lines": 0}
+{"mode": "docker-root", "round": 4, "at": "2027-01-01T03:20:30+01:00", "task": "containers left", "rc": 0, "seconds": 0.060545259, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:27+01:00", "task": "start project", "rc": 0, "seconds": 3.090891232, "output_lines": 22}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:27+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:27+01:00", "task": "status of project", "rc": 0, "seconds": 0.048852719, "output_lines": 6}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:27+01:00", "task": "enter container", "rc": 0, "seconds": 0.060231053, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:28+01:00", "task": "copy file out", "rc": 0, "seconds": 0.033034177, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:28+01:00", "task": "write to database", "rc": 1, "seconds": 0.100216178, "output_lines": 3}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:31+01:00", "task": "change image and up", "rc": 0, "seconds": 1.52050774, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:33+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 1.5, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:36+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.743912541, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:38+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:38+01:00", "task": "disk use", "rc": 0, "seconds": 0.093481205, "output_lines": 5}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:46+01:00", "task": "down", "rc": 0, "seconds": 7.811612605, "output_lines": 15}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:46+01:00", "task": "volume still there", "rc": 0, "seconds": 0.025486595, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:49+01:00", "task": "start again", "rc": 0, "seconds": 2.764497447, "output_lines": 21}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:45:52+01:00", "task": "data still there", "rc": 1, "seconds": 0.098696422, "output_lines": 4}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:46:00+01:00", "task": "down -v", "rc": 0, "seconds": 7.925951872, "output_lines": 16}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:46:00+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.026785516, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 4, "at": "2026-12-31T21:46:00+01:00", "task": "containers left", "rc": 0, "seconds": 0.026348286, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:19+01:00", "task": "start project", "rc": 0, "seconds": 3.232400981, "output_lines": 22}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:19+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:19+01:00", "task": "status of project", "rc": 0, "seconds": 0.061085498, "output_lines": 6}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:19+01:00", "task": "enter container", "rc": 0, "seconds": 0.084126832, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:19+01:00", "task": "copy file out", "rc": 0, "seconds": 0.028534601, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:19+01:00", "task": "write to database", "rc": 0, "seconds": 0.123964154, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:22+01:00", "task": "change image and up", "rc": 1, "seconds": 0.719736311, "output_lines": 21}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:45+01:00", "task": "after change image", "containers_replaced": 0, "of": 5, "web_down_seconds": 24.1, "web_image": ""}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:48+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.625447374, "output_lines": 19}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:50+01:00", "task": "after change setting", "containers_replaced": 1, "of": 4, "web_down_seconds": 2.6, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:50+01:00", "task": "disk use", "rc": 0, "seconds": 0.100564873, "output_lines": 5}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:58+01:00", "task": "down", "rc": 0, "seconds": 7.781853462, "output_lines": 15}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:44:58+01:00", "task": "volume still there", "rc": 0, "seconds": 0.042928639, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:45:04+01:00", "task": "start again", "rc": 0, "seconds": 5.699827442, "output_lines": 21}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:45:07+01:00", "task": "data still there", "rc": 0, "seconds": 0.132917706, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:45:15+01:00", "task": "down -v", "rc": 0, "seconds": 7.831973995, "output_lines": 16}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:45:15+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.038065565, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 4, "at": "2026-12-31T21:45:15+01:00", "task": "containers left", "rc": 0, "seconds": 0.038049155, "output_lines": 0}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:04+01:00", "task": "start project", "rc": 0, "seconds": 5.081644508, "output_lines": 11}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:04+01:00", "task": "web page answers", "rc": 0}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:04+01:00", "task": "status of project", "rc": 0, "seconds": 0.220177471, "output_lines": 6}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:05+01:00", "task": "enter container", "rc": 0, "seconds": 0.27794202, "output_lines": 1}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:05+01:00", "task": "copy file out", "rc": 0, "seconds": 0.143792746, "output_lines": 0}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:05+01:00", "task": "write to database", "rc": 0, "seconds": 0.397435579, "output_lines": 1}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:15+01:00", "task": "change image and up", "rc": 0, "seconds": 7.399578438, "output_lines": 24}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:17+01:00", "task": "after change image", "containers_replaced": 5, "of": 5, "web_down_seconds": 7.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:27+01:00", "task": "change setting and up", "rc": 0, "seconds": 8.534819681, "output_lines": 24}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:29+01:00", "task": "after change setting", "containers_replaced": 5, "of": 5, "web_down_seconds": 7.1, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:29+01:00", "task": "disk use", "rc": 0, "seconds": 0.138223827, "output_lines": 4}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:32+01:00", "task": "down", "rc": 0, "seconds": 2.508805513, "output_lines": 13}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:32+01:00", "task": "volume still there", "rc": 0, "seconds": 0.055113172, "output_lines": 2}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:37+01:00", "task": "start again", "rc": 0, "seconds": 5.015636011, "output_lines": 11}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:40+01:00", "task": "data still there", "rc": 0, "seconds": 0.403807015, "output_lines": 1}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:43+01:00", "task": "down -v", "rc": 0, "seconds": 2.45415525, "output_lines": 14}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:43+01:00", "task": "volume is gone", "rc": 1, "seconds": 0.078614624, "output_lines": 1}
+{"mode": "podman-rootless", "round": 4, "at": "2027-01-01T03:23:43+01:00", "task": "containers left", "rc": 0, "seconds": 0.082180429, "output_lines": 0}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:51+01:00", "task": "start project", "rc": 0, "seconds": 8.830256999, "output_lines": 26}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:51+01:00", "task": "web page answers", "rc": 0}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:51+01:00", "task": "status of project", "rc": 0, "seconds": 0.144545429, "output_lines": 6}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:52+01:00", "task": "enter container", "rc": 0, "seconds": 0.084473721, "output_lines": 1}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:52+01:00", "task": "copy file out", "rc": 0, "seconds": 0.050471455, "output_lines": 0}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:52+01:00", "task": "write to database", "rc": 0, "seconds": 0.178200296, "output_lines": 1}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:56+01:00", "task": "change image and up", "rc": 0, "seconds": 1.409346692, "output_lines": 10}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:20:58+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.7, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:01+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.6765969, "output_lines": 10}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:03+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:04+01:00", "task": "disk use", "rc": 0, "seconds": 0.970365845, "output_lines": 5}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:06+01:00", "task": "down", "rc": 0, "seconds": 1.657916397, "output_lines": 22}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:06+01:00", "task": "volume still there", "rc": 0, "seconds": 0.053299593, "output_lines": 1}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:10+01:00", "task": "start again", "rc": 0, "seconds": 4.517976501, "output_lines": 24}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:14+01:00", "task": "data still there", "rc": 0, "seconds": 0.251674697, "output_lines": 1}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:15+01:00", "task": "down -v", "rc": 0, "seconds": 1.507964927, "output_lines": 24}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:15+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.040689235, "output_lines": 0}
+{"mode": "docker-root", "round": 5, "at": "2027-01-01T03:21:15+01:00", "task": "containers left", "rc": 0, "seconds": 0.04981479, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:19+01:00", "task": "start project", "rc": 0, "seconds": 2.81433606, "output_lines": 22}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:19+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:19+01:00", "task": "status of project", "rc": 0, "seconds": 0.061502442, "output_lines": 6}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:19+01:00", "task": "enter container", "rc": 0, "seconds": 0.057834225, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:19+01:00", "task": "copy file out", "rc": 0, "seconds": 0.032089463, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:19+01:00", "task": "write to database", "rc": 1, "seconds": 0.093466861, "output_lines": 3}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:22+01:00", "task": "change image and up", "rc": 0, "seconds": 1.270893746, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:24+01:00", "task": "after change image", "containers_replaced": 1, "of": 5, "web_down_seconds": 1.3, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:27+01:00", "task": "change setting and up", "rc": 0, "seconds": 2.009556393, "output_lines": 19}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:29+01:00", "task": "after change setting", "containers_replaced": 1, "of": 5, "web_down_seconds": 0.0, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:30+01:00", "task": "disk use", "rc": 0, "seconds": 0.103194351, "output_lines": 5}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:37+01:00", "task": "down", "rc": 0, "seconds": 7.894595339, "output_lines": 15}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:38+01:00", "task": "volume still there", "rc": 0, "seconds": 0.024180834, "output_lines": 1}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:40+01:00", "task": "start again", "rc": 0, "seconds": 2.803056994, "output_lines": 21}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:43+01:00", "task": "data still there", "rc": 1, "seconds": 0.105039706, "output_lines": 4}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:51+01:00", "task": "down -v", "rc": 0, "seconds": 7.712748907, "output_lines": 16}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:51+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.025028164, "output_lines": 0}
+{"mode": "nerdctl-root", "round": 5, "at": "2026-12-31T21:47:51+01:00", "task": "containers left", "rc": 0, "seconds": 0.025050635, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:13+01:00", "task": "start project", "rc": 0, "seconds": 3.588455509, "output_lines": 22}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:13+01:00", "task": "web page answers", "rc": 0}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:13+01:00", "task": "status of project", "rc": 0, "seconds": 0.063311697, "output_lines": 6}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:13+01:00", "task": "enter container", "rc": 0, "seconds": 0.074144979, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:13+01:00", "task": "copy file out", "rc": 0, "seconds": 0.033470417, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:13+01:00", "task": "write to database", "rc": 0, "seconds": 0.183674692, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:16+01:00", "task": "change image and up", "rc": 1, "seconds": 0.705604456, "output_lines": 19}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:39+01:00", "task": "after change image", "containers_replaced": 0, "of": 5, "web_down_seconds": 24.1, "web_image": ""}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:42+01:00", "task": "change setting and up", "rc": 0, "seconds": 1.704754477, "output_lines": 19}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:44+01:00", "task": "after change setting", "containers_replaced": 1, "of": 4, "web_down_seconds": 2.6, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:45+01:00", "task": "disk use", "rc": 0, "seconds": 0.134234471, "output_lines": 5}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:52+01:00", "task": "down", "rc": 0, "seconds": 7.878316299, "output_lines": 15}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:52+01:00", "task": "volume still there", "rc": 0, "seconds": 0.039431098, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:56+01:00", "task": "start again", "rc": 0, "seconds": 3.000379562, "output_lines": 21}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:46:59+01:00", "task": "data still there", "rc": 0, "seconds": 0.124247803, "output_lines": 1}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:47:07+01:00", "task": "down -v", "rc": 0, "seconds": 8.005208275, "output_lines": 16}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:47:07+01:00", "task": "volume is gone", "rc": 0, "seconds": 0.037336978, "output_lines": 0}
+{"mode": "nerdctl-rootless", "round": 5, "at": "2026-12-31T21:47:07+01:00", "task": "containers left", "rc": 0, "seconds": 0.038130186, "output_lines": 0}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:23:59+01:00", "task": "start project", "rc": 0, "seconds": 4.730982801, "output_lines": 11}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:23:59+01:00", "task": "web page answers", "rc": 0}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:23:59+01:00", "task": "status of project", "rc": 0, "seconds": 0.261983704, "output_lines": 6}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:00+01:00", "task": "enter container", "rc": 0, "seconds": 0.323024911, "output_lines": 1}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:00+01:00", "task": "copy file out", "rc": 0, "seconds": 0.196859091, "output_lines": 0}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:00+01:00", "task": "write to database", "rc": 0, "seconds": 0.510197939, "output_lines": 1}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:10+01:00", "task": "change image and up", "rc": 0, "seconds": 7.468183362, "output_lines": 24}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:12+01:00", "task": "after change image", "containers_replaced": 5, "of": 5, "web_down_seconds": 7.1, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:21+01:00", "task": "change setting and up", "rc": 0, "seconds": 7.605976961, "output_lines": 24}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:23+01:00", "task": "after change setting", "containers_replaced": 5, "of": 5, "web_down_seconds": 7.2, "web_image": "docker.io/library/nginx:1.29.0-alpine"}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:24+01:00", "task": "disk use", "rc": 0, "seconds": 0.228616254, "output_lines": 4}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:26+01:00", "task": "down", "rc": 0, "seconds": 2.733577549, "output_lines": 13}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:26+01:00", "task": "volume still there", "rc": 0, "seconds": 0.076947411, "output_lines": 2}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:31+01:00", "task": "start again", "rc": 0, "seconds": 4.680978102, "output_lines": 11}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:35+01:00", "task": "data still there", "rc": 0, "seconds": 0.460724127, "output_lines": 1}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:37+01:00", "task": "down -v", "rc": 0, "seconds": 2.202051416, "output_lines": 14}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:37+01:00", "task": "volume is gone", "rc": 1, "seconds": 0.051261833, "output_lines": 1}
+{"mode": "podman-rootless", "round": 5, "at": "2027-01-01T03:24:37+01:00", "task": "containers left", "rc": 0, "seconds": 0.044581746, "output_lines": 0}

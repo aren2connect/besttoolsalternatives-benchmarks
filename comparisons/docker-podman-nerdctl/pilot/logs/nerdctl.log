@@ -1,0 +1,248 @@
+
+### versions
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl version | head -30; sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose version
+ buildctl:
+  Version:	v0.35.2
+  GitCommit:	44bd8481ac316b532d5514834d7796cfcd1f4ec6
+
+Server:
+ containerd:
+  Version:	2.2.2
+  GitCommit:	
+ runc:
+  Version:	1.6.1
+  GitCommit:	v1.6.1-0-g37b7bd4
+nerdctl Compose version v2.4.5
+rc=0
+
+### compose up
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose up -d
+time="2026-12-31T13:55:25+01:00" level=warning msg="Ignoring: service web: depends_on: db: [Required]"
+time="2026-12-31T13:55:25+01:00" level=warning msg="Ignoring: service web: depends_on: db: condition service_healthy"
+time="2026-12-31T13:55:25+01:00" level=warning msg="cpus is deprecated, use deploy.resources.limits.cpus"
+time="2026-12-31T13:55:25+01:00" level=warning msg="mem_limit is deprecated, use deploy.resources.limits.memory"
+time="2026-12-31T13:55:25+01:00" level=info msg="Creating network nerdctl_back"
+time="2026-12-31T13:55:28+01:00" level=info msg="Creating volume nerdctl_dbdata"
+time="2026-12-31T13:55:28+01:00" level=info msg="Ensuring image postgres:17-alpine"
+time="2026-12-31T13:55:28+01:00" level=info msg="Ensuring image nginx:1.29-alpine"
+time="2026-12-31T13:55:28+01:00" level=info msg="Ensuring image alpine:3.22"
+time="2026-12-31T13:55:28+01:00" level=info msg="Ensuring image alpine:3.22"
+time="2026-12-31T13:55:28+01:00" level=info msg="Ensuring image alpine:3.22"
+time="2026-12-31T13:55:28+01:00" level=info msg="Creating container nerdctl-db-1"
+time="2026-12-31T13:55:28+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl run --cidfile=/tmp/compose-581888612/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=db -l=com.docker.compose.config-hash=3bd08b4d210d27721878416ffe682f136f9a3c45af8de5008936eb03016e2a65 -d --name=nerdctl-db-1 --pull=never -e=POSTGRES_PASSWORD=test-only --net=nerdctl_back --hostname=db --restart=unless-stopped -v=nerdctl_dbdata:/var/lib/postgresql/data --health-cmd=pg_isready -U postgres --health-interval=2s --health-timeout=3s --health-retries=20 postgres:17-alpine]"
+time="2026-12-31T13:55:31+01:00" level=warning msg="volume \"nerdctl_dbdata\" already exists and will be returned as-is"
+time="2026-12-31T13:55:32+01:00" level=info msg="Creating container nerdctl-web-1"
+time="2026-12-31T13:55:32+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl run --cidfile=/tmp/compose-3689375176/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=web -l=com.docker.compose.config-hash=0c639eaebcd9670d909785fba79c3878faf695bd076a2796f42da306bc7414f4 -d --name=nerdctl-web-1 --pull=never --net=nerdctl_back --hostname=web -p=8083:80/tcp --restart=unless-stopped -v=/home/tester/p/nerdctl/html:/usr/share/nginx/html:ro nginx:1.29-alpine]"
+time="2026-12-31T13:55:34+01:00" level=info msg="Creating container nerdctl-count-1"
+time="2026-12-31T13:55:34+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl run --cidfile=/tmp/compose-645985219/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=count -l=com.docker.compose.config-hash=1c9abd25d1fe989b20730cc4273cba7de4e96c0f4935a38339c84956b6ad4cbf -d --name=nerdctl-count-1 --pull=never --net=nerdctl_back --hostname=count --stop-signal=SIGKILL --restart=unless-stopped alpine:3.22 sh -c i=0; while [ $i -lt 1000 ]; do i=$((i+1)); echo line-$i; done; exec sleep 100000]"
+time="2026-12-31T13:55:35+01:00" level=info msg="Creating container nerdctl-biglog-1"
+time="2026-12-31T13:55:35+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl run --cidfile=/tmp/compose-4030710472/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=biglog -l=com.docker.compose.config-hash=85f141ddd79b66d32fe3670e54071505438f88ade4e8b2d6686c5074b5cd2d94 -d --name=nerdctl-biglog-1 --pull=never --log-driver=json-file --log-opt=max-size=1m --log-opt=max-file=2 --net=nerdctl_back --hostname=biglog --stop-signal=SIGKILL --restart=unless-stopped alpine:3.22 sh -c yes 0123456789012345678901234567890123456789012345678 | head -n 100000; exec sleep 100000]"
+time="2026-12-31T13:55:35+01:00" level=info msg="Creating container nerdctl-load-1"
+time="2026-12-31T13:55:35+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl run --cidfile=/tmp/compose-1399465457/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=load -l=com.docker.compose.config-hash=db4f4d6d2d3dab5673a98b40e9c769032dfeecbfc70cdc7630aae2ba97247d24 -d --name=nerdctl-load-1 --pull=never --cpus=0.500000 -m=134217728 --net=nerdctl_back --hostname=load --stop-signal=SIGKILL --restart=unless-stopped alpine:3.22 sh -c dd if=/dev/zero of=/dev/shm/x bs=1M count=50 2>/dev/null; while :; do :; done]"
+rc=0
+
+### web answers
+$ curl -fsS localhost:8083
+<h1>hello from compose</h1>
+rc=0
+
+### compose ps
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose ps
+NAME                IMAGE                                   COMMAND                   SERVICE    STATUS     PORTS
+nerdctl-db-1        docker.io/library/postgres:17-alpine    "docker-entrypoint.s…"    db         running    
+nerdctl-load-1      docker.io/library/alpine:3.22           "sh -c dd if=/dev/ze…"    load       running    
+nerdctl-web-1       docker.io/library/nginx:1.29-alpine     "/docker-entrypoint.…"    web        running    0.0.0.0:8083->80/tcp
+nerdctl-count-1     docker.io/library/alpine:3.22           "sh -c i=0; while [ …"    count      running    
+nerdctl-biglog-1    docker.io/library/alpine:3.22           "sh -c yes 012345678…"    biglog     running    
+rc=0
+names: nerdctl-count-1 nerdctl-biglog-1 nerdctl-load-1 nerdctl-db-1 nerdctl-web-1
+
+### log lines, one container (expect 1000)
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl logs nerdctl-count-1 2>&1 | grep -c line-
+1000
+rc=0
+
+### log tail
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl logs --tail 2 nerdctl-count-1
+line-999
+line-1000
+rc=0
+
+### log since, with timestamps
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl logs --since 10m -t nerdctl-count-1 2>&1 | tail -1
+2026-12-31T12:55:35.211226067Z line-1000
+rc=0
+
+### log follow, 2 seconds
+$ timeout 2 sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl logs -f --tail 1 nerdctl-count-1; true
+line-1000
+rc=0
+
+### logs, whole project (expect 1000 line- lines)
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose logs 2>&1 | grep -c line-
+1000
+rc=0
+
+### logs, one service with tail
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose logs --tail 2 count
+count-1 |line-999
+count-1 |line-1000
+rc=0
+
+### big log, lines still available (wrote 100000, limit 2x1MB)
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl logs nerdctl-biglog-1 2>&1 | grep -c 0123
+5
+rc=0
+
+### log driver
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl inspect -f '{{json .HostConfig.LogConfig}}' nerdctl-biglog-1
+{"driver":"json-file","opts":{"max-file":"2","max-size":"1m"},"address":"/run/containerd/containerd.sock"}
+rc=0
+
+### stats, all containers
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl stats --no-stream
+CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+1b8212b5e56e   nerdctl-db-1   0.03%     21.46MiB / 7.244GiB   0.29%     3.57kB / 542B     0B / 81MB     6
+59de2a861ab4   nerdctl-load   49.73%    50.48MiB / 128MiB     39.44%    1.29kB / 542B     0B / 0B       1
+6d0d06012560   nerdctl-web-   0.00%     4.723MiB / 7.244GiB   0.06%     3.87kB / 1.79kB   0B / 16.4kB   5
+71a74ce3a063   nerdctl-coun   0.00%     372KiB / 7.244GiB     0.00%     1.99kB / 542B     0B / 0B       1
+e9ec8a3b9071   nerdctl-bigl   0.00%     368KiB / 7.244GiB     0.00%     1.56kB / 472B     0B / 0B       1
+rc=0
+
+### stats, one container
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl stats --no-stream nerdctl-load-1
+CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O   PIDS
+59de2a861ab4   nerdctl-load   49.66%    50.48MiB / 128MiB   39.44%    1.29kB / 542B   0B / 0B     1
+rc=0
+
+### stats, json
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl stats --no-stream --format '{{json .}}' nerdctl-load-1
+{"Name":"nerdctl-load","ID":"59de2a861ab4","CPUPerc":"49.70%","MemUsage":"50.48MiB / 128MiB","MemPerc":"39.44%","NetIO":"1.29kB / 542B","BlockIO":"0B / 0B","PIDs":"1"}
+rc=0
+
+### compose stats
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose stats --no-stream
+time="2026-12-31T13:55:42+01:00" level=fatal msg="unknown flag: --no-stream"
+rc=1
+
+### load container according to Linux (/sys/fs/cgroup/system.slice/nerdctl-59de2a861ab4d35aa705ac5de0107f49ecf40e20cd559b517e970cfe5b54e9f7.scope)
+memory=52936704 limit=134217728 cpu.max=50000 100000
+cpu_percent=50
+
+### health status
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl inspect nerdctl-db-1 | grep -A2 -m1 -E '"Health(check)?": *\{'
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+rc=0
+
+### exec
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl exec nerdctl-db-1 psql -U postgres -tc 'select 42'
+       42
+
+rc=0
+
+### copy a file out
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl cp nerdctl-web-1:/etc/nginx/nginx.conf ./x.conf && wc -l x.conf
+32 x.conf
+rc=0
+
+### top
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl top nerdctl-web-1
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                5000                4938                0                   13:55               ?                   00:00:00            nginx: master process nginx -g daemon off;
+syslog              5338                5000                0                   13:55               ?                   00:00:00            nginx: worker process
+syslog              5339                5000                0                   13:55               ?                   00:00:00            nginx: worker process
+syslog              5340                5000                0                   13:55               ?                   00:00:00            nginx: worker process
+syslog              5341                5000                0                   13:55               ?                   00:00:00            nginx: worker process
+rc=0
+
+### restart one service
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose restart count
+time="2026-12-31T13:55:45+01:00" level=info msg="Restarting container nerdctl-count-1"
+rc=0
+
+### log lines after restart (expect 2000)
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl logs nerdctl-count-1 2>&1 | grep -c line-
+2000
+rc=0
+
+### change image, up again
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose up -d
+time="2026-12-31T13:55:48+01:00" level=warning msg="Ignoring: service web: depends_on: db: [Required]"
+time="2026-12-31T13:55:48+01:00" level=warning msg="Ignoring: service web: depends_on: db: condition service_healthy"
+time="2026-12-31T13:55:48+01:00" level=warning msg="cpus is deprecated, use deploy.resources.limits.cpus"
+time="2026-12-31T13:55:48+01:00" level=warning msg="mem_limit is deprecated, use deploy.resources.limits.memory"
+time="2026-12-31T13:55:48+01:00" level=info msg="Ensuring image postgres:17-alpine"
+time="2026-12-31T13:55:48+01:00" level=info msg="Ensuring image nginx:1.29.0-alpine"
+time="2026-12-31T13:55:48+01:00" level=info msg="Ensuring image alpine:3.22"
+time="2026-12-31T13:55:48+01:00" level=info msg="Ensuring image alpine:3.22"
+time="2026-12-31T13:55:48+01:00" level=info msg="Ensuring image alpine:3.22"
+time="2026-12-31T13:55:48+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl start 1b8212b5e56e299c95490eeb84e3287df0b9fd03b6f76712e709ca76159399e9]"
+time="2026-12-31T13:55:48+01:00" level=warning msg="container 1b8212b5e56e299c95490eeb84e3287df0b9fd03b6f76712e709ca76159399e9 is already running"
+time="2026-12-31T13:55:48+01:00" level=info msg="Re-creating container nerdctl-web-1"
+time="2026-12-31T13:55:48+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl run --cidfile=/tmp/compose-4148784377/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=web -l=com.docker.compose.config-hash=afc848b6b761c1f2c8f6c18170147eb285421f4cb910b9ecbeb515c5480347b2 -d --name=nerdctl-web-1 --pull=never --net=nerdctl_back --hostname=web -p=8083:80/tcp --restart=unless-stopped -v=/home/tester/p/nerdctl/html:/usr/share/nginx/html:ro nginx:1.29.0-alpine]"
+time="2026-12-31T13:55:49+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl start 71a74ce3a0630f4a642b759be7b398d7fac54ecfd09c80655dbe5bdde3b2c241]"
+time="2026-12-31T13:55:49+01:00" level=warning msg="container 71a74ce3a0630f4a642b759be7b398d7fac54ecfd09c80655dbe5bdde3b2c241 is already running"
+time="2026-12-31T13:55:49+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl start e9ec8a3b9071dc7e25dcdbb6bca32359d890499d4045f48425dbe5d83b1d935c]"
+time="2026-12-31T13:55:49+01:00" level=warning msg="container e9ec8a3b9071dc7e25dcdbb6bca32359d890499d4045f48425dbe5d83b1d935c is already running"
+time="2026-12-31T13:55:49+01:00" level=info msg="Running [/home/tester/nerdctl/bin/nerdctl start 59de2a861ab4d35aa705ac5de0107f49ecf40e20cd559b517e970cfe5b54e9f7]"
+time="2026-12-31T13:55:49+01:00" level=warning msg="container 59de2a861ab4d35aa705ac5de0107f49ecf40e20cd559b517e970cfe5b54e9f7 is already running"
+rc=0
+
+### image now used
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl inspect -f '{{.Config.Image}}' nerdctl-web-1; curl -fsS localhost:8083
+docker.io/library/nginx:1.29.0-alpine
+<h1>hello from compose</h1>
+rc=0
+
+### disk use
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl system df
+time="2026-12-31T13:55:51+01:00" level=error msg="`buildctl` needs to be installed and `buildkitd` needs to be running, see https://github.com/moby/buildkit" error="failed to ping to host unix:///run/buildkit-default/buildkitd.sock: exit status 1\nfailed to ping to host unix:///run/buildkit/buildkitd.sock: exit status 1"
+time="2026-12-31T13:55:51+01:00" level=warning msg="BuildKit is not running. The build cache usage will be reported as empty." error="no buildkit host is available, tried 2 candidates: failed to ping to host unix:///run/buildkit-default/buildkitd.sock: exit status 1\nfailed to ping to host unix:///run/buildkit/buildkitd.sock: exit status 1"
+TYPE             TOTAL    ACTIVE    SIZE       RECLAIMABLE
+Images           4        3         623.3MB    92.56MB (14%)
+Containers       5        5         131.1kB    0B (0%)
+Local Volumes    1        1         40.42MB    0B (0%)
+Build Cache      0        0         0B         0B
+rc=0
+
+### stop
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose stop
+time="2026-12-31T13:55:51+01:00" level=info msg="Stopping container nerdctl-web-1"
+time="2026-12-31T13:55:51+01:00" level=info msg="Stopping container nerdctl-db-1"
+time="2026-12-31T13:55:55+01:00" level=info msg="Stopping container nerdctl-load-1"
+time="2026-12-31T13:55:55+01:00" level=info msg="Stopping container nerdctl-biglog-1"
+time="2026-12-31T13:55:55+01:00" level=info msg="Stopping container nerdctl-count-1"
+rc=0
+
+### start
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose start
+time="2026-12-31T13:55:55+01:00" level=warning msg="cpus is deprecated, use deploy.resources.limits.cpus"
+time="2026-12-31T13:55:55+01:00" level=warning msg="mem_limit is deprecated, use deploy.resources.limits.memory"
+time="2026-12-31T13:55:55+01:00" level=warning msg="Ignoring: service web: depends_on: db: [Required]"
+time="2026-12-31T13:55:55+01:00" level=warning msg="Ignoring: service web: depends_on: db: condition service_healthy"
+Container nerdctl-load-1 started
+Container nerdctl-db-1 started
+Container nerdctl-web-1 started
+Container nerdctl-count-1 started
+Container nerdctl-biglog-1 started
+rc=0
+
+### web answers after start
+$ curl -fsS localhost:8083
+<h1>hello from compose</h1>
+rc=0
+
+### stop again
+$ sudo env CNI_PATH=/home/tester/nerdctl/libexec/cni PATH=/home/tester/nerdctl/bin:/usr/sbin:/usr/bin:/sbin:/bin /home/tester/nerdctl/bin/nerdctl compose stop
+time="2026-12-31T13:56:05+01:00" level=info msg="Stopping container nerdctl-count-1"
+time="2026-12-31T13:56:05+01:00" level=info msg="Stopping container nerdctl-web-1"
+time="2026-12-31T13:56:05+01:00" level=info msg="Stopping container nerdctl-db-1"
+time="2026-12-31T13:56:09+01:00" level=info msg="Stopping container nerdctl-load-1"
+time="2026-12-31T13:56:09+01:00" level=info msg="Stopping container nerdctl-biglog-1"
+rc=0
+
+real	0m43.864s
+user	0m1.725s
+sys	0m1.630s

@@ -1,0 +1,15 @@
+{"program": "docker", "mode": "root", "rc": 0, "seconds": 23.349514056, "disk_bytes_with_download": 475742208, "disk_bytes": 265510912, "at": "2026-12-31T16:14:52+01:00"}
+{"program": "nerdctl", "mode": "root", "rc": 0, "seconds": 27.507230255, "disk_bytes_with_download": 1072537600, "disk_bytes": 633589760, "at": "2026-12-31T16:17:33+01:00"}
+{"program": "podman", "mode": "root", "rc": 0, "seconds": 28.65396954, "disk_bytes_with_download": 384454656, "disk_bytes": 180273152, "at": "2026-12-31T16:16:21+01:00"}
+{"program": "docker", "mode": "root", "rc": 0, "seconds": 20.843847746, "disk_bytes_with_download": 475738112, "disk_bytes": 265506816, "at": "2026-12-31T16:21:39+01:00"}
+{"program": "nerdctl", "mode": "root", "rc": 0, "seconds": 27.487618511, "disk_bytes_with_download": 1072537600, "disk_bytes": 633593856, "at": "2026-12-31T16:20:14+01:00"}
+{"program": "podman", "mode": "root", "rc": 0, "seconds": 23.659798964, "disk_bytes_with_download": 384458752, "disk_bytes": 180277248, "at": "2026-12-31T16:18:57+01:00"}
+{"program": "docker", "mode": "root", "rc": 0, "seconds": 22.500608166, "disk_bytes_with_download": 475738112, "disk_bytes": 265506816, "at": "2026-12-31T16:24:36+01:00"}
+{"program": "nerdctl", "mode": "root", "rc": 0, "seconds": 26.01992266, "disk_bytes_with_download": 1072545792, "disk_bytes": 633602048, "at": "2026-12-31T16:23:09+01:00"}
+{"program": "podman", "mode": "root", "rc": 0, "seconds": 26.984616869, "disk_bytes_with_download": 384466944, "disk_bytes": 180281344, "at": "2026-12-31T16:26:05+01:00"}
+{"program": "docker", "mode": "rootless", "rc": 0, "seconds": 10.169165392, "disk_bytes_with_download": 116781056, "disk_bytes": 774144, "at": "2026-12-31T16:15:03+01:00"}
+{"program": "nerdctl", "mode": "rootless", "rc": 0, "seconds": 11.353411005, "disk_bytes_with_download": 116842496, "disk_bytes": 708608, "at": "2026-12-31T16:17:45+01:00"}
+{"program": "docker", "mode": "rootless", "rc": 0, "seconds": 11.945304222, "disk_bytes_with_download": 175226880, "disk_bytes": 117264384, "at": "2026-12-31T16:21:52+01:00"}
+{"program": "nerdctl", "mode": "rootless", "rc": 0, "seconds": 14.203511409, "disk_bytes_with_download": 116842496, "disk_bytes": 696320, "at": "2026-12-31T16:20:29+01:00"}
+{"program": "docker", "mode": "rootless", "rc": 0, "seconds": 9.976961805, "disk_bytes_with_download": 116776960, "disk_bytes": 770048, "at": "2026-12-31T16:24:47+01:00"}
+{"program": "nerdctl", "mode": "rootless", "rc": 0, "seconds": 14.675225338, "disk_bytes_with_download": 116826112, "disk_bytes": 692224, "at": "2026-12-31T16:23:25+01:00"}

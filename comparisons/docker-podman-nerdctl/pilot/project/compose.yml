@@ -1,0 +1,58 @@
+# The same file, unchanged, for docker compose, podman-compose and nerdctl compose.
+services:
+  db:
+    image: docker.io/library/postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    networks: [back]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  web:
+    image: docker.io/library/nginx:1.29-alpine
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT}:80"
+    volumes:
+      - ./html:/usr/share/nginx/html:ro
+    networks: [back]
+  # writes exactly 1000 numbered lines
+  count:
+    image: docker.io/library/alpine:3.22
+    restart: unless-stopped
+    command: ["sh", "-c", "i=0; while [ $$i -lt 1000 ]; do i=$$((i+1)); echo line-$$i; done; exec sleep 100000"]
+    stop_signal: SIGKILL
+    networks: [back]
+  # writes 100000 lines of 50 bytes, about 5 MB, with a log limit of 2 x 1 MB
+  biglog:
+    image: docker.io/library/alpine:3.22
+    restart: unless-stopped
+    command: ["sh", "-c", "yes 0123456789012345678901234567890123456789012345678 | head -n 100000; exec sleep 100000"]
+    stop_signal: SIGKILL
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+    networks: [back]
+  # holds 50 MB of memory and is limited to half a CPU core
+  load:
+    image: docker.io/library/alpine:3.22
+    restart: unless-stopped
+    command: ["sh", "-c", "dd if=/dev/zero of=/dev/shm/x bs=1M count=50 2>/dev/null; while :; do :; done"]
+    stop_signal: SIGKILL
+    mem_limit: 128m
+    cpus: 0.5
+    networks: [back]
+volumes:
+  dbdata:
+networks:
+  back:

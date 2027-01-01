@@ -1,0 +1,106 @@
+
+# sudo nerdctl compose up -d
+time="2026-12-31T14:08:24+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-720490092/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=count -l=c
+time="2026-12-31T14:08:24+01:00" level=info msg="Creating container nerdctl-biglog-1"
+time="2026-12-31T14:08:24+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-1839582876/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=biglog -l
+time="2026-12-31T14:08:25+01:00" level=info msg="Creating container nerdctl-load-1"
+time="2026-12-31T14:08:25+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-2666222282/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=load -l=c
+rc=0 17.0s
+
+# curl -fsS localhost:8083
+<h1>hello from compose</h1>
+rc=0 0.0s
+
+# sudo nerdctl compose exec -T db psql -U postgres -c 'create table keep(x int)'
+CREATE TABLE
+rc=0 0.1s
+
+# sudo nerdctl build -t mine:1 build
+#8 sending tarball
+#8 sending tarball 0.3s done
+#8 DONE 0.9s
+unpacking docker.io/library/mine:1 (sha256:4e20e799037303f8c40606afb62cc30ab740997a29c6ddba64185292d66c6ad2)...
+Loaded image: docker.io/library/mine:1
+rc=0 8.9s
+
+# sudo nerdctl run --rm mine:1
+hello from my own image
+rc=0 0.9s
+
+# sudo nerdctl compose down
+time="2026-12-31T14:08:43+01:00" level=warning msg="Ignoring: service web: depends_on: db: [Required]"
+time="2026-12-31T14:08:43+01:00" level=warning msg="Ignoring: service web: depends_on: db: condition service_healthy"
+time="2026-12-31T14:08:43+01:00" level=warning msg="cpus is deprecated, use deploy.resources.limits.cpus"
+time="2026-12-31T14:08:43+01:00" level=warning msg="mem_limit is deprecated, use deploy.resources.limits.memory"
+time="2026-12-31T14:08:43+01:00" level=info msg="Removing network nerdctl_back"
+rc=0 7.9s
+
+# sudo nerdctl ps -a; sudo nerdctl volume ls; sudo nerdctl network ls
+CONTAINER ID    IMAGE    COMMAND    CREATED    STATUS    PORTS    NAMES
+VOLUME NAME       DIRECTORY
+nerdctl_dbdata    /var/lib/nerdctl/1935db59/volumes/default/nerdctl_dbdata/_data
+NETWORK ID      NAME      FILE
+17f29b073143    bridge    /etc/cni/net.d/nerdctl-bridge.conflist
+                host      
+                none      
+rc=0 0.1s
+
+# sudo nerdctl compose up -d
+time="2026-12-31T14:08:45+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-3171317837/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=count -l=
+time="2026-12-31T14:08:45+01:00" level=info msg="Creating container nerdctl-biglog-1"
+time="2026-12-31T14:08:45+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-3147124819/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=biglog -l
+time="2026-12-31T14:08:46+01:00" level=info msg="Creating container nerdctl-load-1"
+time="2026-12-31T14:08:46+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-219668734/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=load -l=co
+rc=0 2.8s
+
+# sudo nerdctl compose exec -T db psql -U postgres -tc 'select count(*) from keep'
+     0
+
+rc=0 0.1s
+
+# sudo nerdctl compose down -v
+time="2026-12-31T14:09:00+01:00" level=warning msg="mem_limit is deprecated, use deploy.resources.limits.memory"
+time="2026-12-31T14:09:00+01:00" level=warning msg="Ignoring: service web: depends_on: db: [Required]"
+time="2026-12-31T14:09:00+01:00" level=warning msg="Ignoring: service web: depends_on: db: condition service_healthy"
+time="2026-12-31T14:09:00+01:00" level=info msg="Removing network nerdctl_back"
+time="2026-12-31T14:09:00+01:00" level=info msg="Removing volume nerdctl_dbdata"
+rc=0 8.4s
+
+# sudo nerdctl volume ls
+VOLUME NAME    DIRECTORY
+rc=0 0.0s
+
+# sudo nerdctl system prune -af
+qg7iqm3bqkxjkhir2e7o2uq8f
+i8mdes0fdgjfr3pzxq4c45rtw
+sjedhnyw12unsjut6is2e6iol
+grldul06g83mun0ci8bakbv23
+jgn37zwal8g1vtvswsk8i9qhl
+rc=0 0.9s
+
+# sudo nerdctl system df
+TYPE             TOTAL    ACTIVE    SIZE    RECLAIMABLE
+Images           0        0         0B      0B
+Containers       0        0         0B      0B
+Local Volumes    0        0         0B      0B
+Build Cache      0        0         0B      0B
+rc=0 0.1s
+
+# sudo nerdctl compose up -d
+time="2026-12-31T14:09:14+01:00" level=info msg="Ensuring image docker.io/library/alpine:3.22"
+time="2026-12-31T14:09:14+01:00" level=info msg="Creating container nerdctl-biglog-1"
+time="2026-12-31T14:09:14+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-778439323/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=biglog -l=
+time="2026-12-31T14:09:14+01:00" level=info msg="Creating container nerdctl-load-1"
+time="2026-12-31T14:09:14+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-665390708/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=load -l=co
+time="2026-12-31T14:09:15+01:00" level=info msg="Creating container nerdctl-db-1"
+time="2026-12-31T14:09:15+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-1201218587/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=db -l=com
+time="2026-12-31T14:09:15+01:00" level=warning msg="volume \"nerdctl_dbdata\" already exists and will be returned as-is"
+time="2026-12-31T14:09:15+01:00" level=info msg="Creating container nerdctl-web-1"
+time="2026-12-31T14:09:15+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-399236211/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=web -l=com
+time="2026-12-31T14:09:16+01:00" level=info msg="Creating container nerdctl-count-1"
+time="2026-12-31T14:09:16+01:00" level=info msg="Running [/usr/local/bin/nerdctl run --cidfile=/tmp/compose-2965322581/cid -l=com.docker.compose.project=nerdctl -l=com.docker.compose.service=count -l=
+rc=0 16.1s
+
+# curl -fsS localhost:8083
+<h1>hello from compose</h1>
+rc=0 0.0s

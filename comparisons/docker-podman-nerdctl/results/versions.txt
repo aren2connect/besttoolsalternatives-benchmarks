@@ -1,0 +1,10 @@
+Read from the three test servers on 1 January 2027, after the tests.
+docker 29.10.2
+compose 5.8.1
+podman 5.7.0
+podman-compose 1.5.0
+nerdctl 2.4.5
+containerd 2.4.4
+runc 1.6.1
+buildkitd 0.35.2
+Ubuntu 26.04.1 LTS, kernel 7.0.0-56-generic (read on the nerdctl server)
